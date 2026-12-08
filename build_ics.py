@@ -60,7 +60,7 @@ def from_app_api():
         local = utc.astimezone(TZ)
         date = (local + dt.timedelta(hours=12)).date()  # robust to DST edges
         days.append((date, d.get("temp_max"), d.get("temp_min"),
-                     d.get("icon_descriptor")))
+                     d.get("icon_descriptor"), d.get("short_text")))
     return days, f"{hit['name']} (BOM app API)"
 
 
@@ -85,8 +85,10 @@ def from_ftp():
                 tmax = vals.get("air_temperature_maximum")
                 tmin = vals.get("air_temperature_minimum")
                 icon = FTP_CODES.get(vals.get("forecast_icon_code", ""))
+                texts = {t.get("type"): t.text for t in p.findall("text")}
                 days.append((date, float(tmax) if tmax else None,
-                             float(tmin) if tmin else None, icon))
+                             float(tmin) if tmin else None, icon,
+                             texts.get("precis")))
             return days, f"{FALLBACK_TOWN} (BOM FTP précis)"
     raise RuntimeError("Melbourne not found in IDV10450.xml")
 
@@ -107,16 +109,17 @@ def build(days, source):
     # so show tonight's low (the next day's minimum) instead.
     if len(days) > 1 and days[0][2] is None:
         d = days[0]
-        days[0] = (d[0], d[1], days[1][2], d[3])
+        days[0] = (d[0], d[1], days[1][2], d[3], d[4])
     stamp = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%dT%H%M%SZ")
     lines = ["BEGIN:VCALENDAR", "VERSION:2.0",
              "PRODID:-//bom-forecast//EN", "CALSCALE:GREGORIAN",
              "X-WR-CALNAME:BOM Forecast", f"X-WR-TIMEZONE:{TZ.key}",
              "REFRESH-INTERVAL;VALUE=DURATION:PT1H",
              "X-PUBLISHED-TTL:PT1H"]
-    for date, tmax, tmin, icon in days:
+    for date, tmax, tmin, icon, text in days:
         temps = "/".join(fmt(t) for t in (tmin, tmax) if t is not None) or "–"
-        title = f"{EMOJI.get(icon, FALLBACK_EMOJI)} {temps}"
+        text = (text or "").strip().rstrip(".")
+        title = f"{EMOJI.get(icon, FALLBACK_EMOJI)} {temps} {text}".rstrip()
         nxt = date + dt.timedelta(days=1)
         lines += ["BEGIN:VEVENT",
                   f"UID:bom-forecast-{date:%Y%m%d}@bentleigh-east",
