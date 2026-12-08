@@ -1,11 +1,10 @@
 name: Update BOM forecast
 on:
   schedule:
-    # UTC. AEDT = UTC+11 (AEST = UTC+10), so these are ~5:40am, 11:40am,
-    # 5:40pm AEDT: just after BOM's morning, midday and afternoon issues.
-    - cron: "40 18 * * *"
-    - cron: "40 0 * * *"
-    - cron: "40 6 * * *"
+    # Hourly, at 17 minutes past (off-peak minute; GitHub often delays or
+    # skips scheduled runs, so we run often). The script only commits when
+    # the forecast has actually changed, so extra runs cost nothing.
+    - cron: "17 * * * *"
   workflow_dispatch:
 permissions:
   contents: write
