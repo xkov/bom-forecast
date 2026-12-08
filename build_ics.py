@@ -59,8 +59,18 @@ def from_app_api():
         utc = dt.datetime.fromisoformat(d["date"].replace("Z", "+00:00"))
         local = utc.astimezone(TZ)
         date = (local + dt.timedelta(hours=12)).date()  # robust to DST edges
+        rain = d.get("rain") or {}
+        amt = rain.get("amount") or {}
+        parts = []
+        if rain.get("chance") is not None:
+            parts.append(f"Chance of rain: {rain['chance']}%")
+        if amt.get("max") is not None:
+            parts.append(f"Possible rainfall: {amt.get('min') or 0} to "
+                         f"{amt['max']} mm")
+        notes = "\n".join(filter(None, [
+            "\n".join(parts), d.get("extended_text")]))
         days.append((date, d.get("temp_max"), d.get("temp_min"),
-                     d.get("icon_descriptor"), d.get("short_text")))
+                     d.get("icon_descriptor"), d.get("short_text"), notes))
     return days, f"{hit['name']} (BOM app API)"
 
 
@@ -73,6 +83,14 @@ def from_ftp():
         ftp.login()
         ftp.retrbinary("RETR /anon/gen/fwo/IDV10450.xml", buf.write)
     root = ET.fromstring(buf.getvalue())
+    long_text = {}
+    for area in root.iter("area"):
+        if area.get("type") != "location" and \
+                FALLBACK_TOWN in (area.get("description") or ""):
+            for p in area.findall("forecast-period"):
+                for t in p.findall("text"):
+                    if t.get("type") in ("forecast", "precis") and t.text:
+                        long_text.setdefault(p.get("index"), t.text)
     for area in root.iter("area"):
         if area.get("type") == "location" and \
                 area.get("description") == FALLBACK_TOWN:
@@ -86,9 +104,19 @@ def from_ftp():
                 tmin = vals.get("air_temperature_minimum")
                 icon = FTP_CODES.get(vals.get("forecast_icon_code", ""))
                 texts = {t.get("type"): t.text for t in p.findall("text")}
+                parts = []
+                if texts.get("probability_of_precipitation"):
+                    parts.append("Chance of rain: "
+                                 + texts["probability_of_precipitation"])
+                if vals.get("precipitation_range"):
+                    parts.append("Possible rainfall: "
+                                 + vals["precipitation_range"])
+                notes = "\n".join(filter(None, [
+                    "\n".join(parts),
+                    long_text.get(p.get("index")) or texts.get("precis")]))
                 days.append((date, float(tmax) if tmax else None,
                              float(tmin) if tmin else None, icon,
-                             texts.get("precis")))
+                             texts.get("precis"), notes))
             return days, f"{FALLBACK_TOWN} (BOM FTP précis)"
     raise RuntimeError("Melbourne not found in IDV10450.xml")
 
@@ -98,7 +126,22 @@ def fmt(t):
 
 
 def esc(s):
-    return s.replace("\\", "\\\\").replace(";", "\\;").replace(",", "\\,")
+    return (s.replace("\\", "\\\\").replace(";", "\\;")
+             .replace(",", "\\,").replace("\r", "").replace("\n", "\\n"))
+
+
+def fold(line):
+    """Fold long lines at 74 bytes (iCalendar requires <= 75)."""
+    out, cur, size = [], "", 0
+    for ch in line:
+        n = len(ch.encode("utf-8"))
+        if size + n > 74:
+            out.append(cur)
+            cur, size = " ", 1
+        cur += ch
+        size += n
+    out.append(cur)
+    return "\r\n".join(out)
 
 
 def build(days, source):
@@ -109,14 +152,14 @@ def build(days, source):
     # so show tonight's low (the next day's minimum) instead.
     if len(days) > 1 and days[0][2] is None:
         d = days[0]
-        days[0] = (d[0], d[1], days[1][2], d[3], d[4])
+        days[0] = (d[0], d[1], days[1][2], d[3], d[4], d[5])
     stamp = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%dT%H%M%SZ")
     lines = ["BEGIN:VCALENDAR", "VERSION:2.0",
              "PRODID:-//bom-forecast//EN", "CALSCALE:GREGORIAN",
              "X-WR-CALNAME:BOM Forecast", f"X-WR-TIMEZONE:{TZ.key}",
              "REFRESH-INTERVAL;VALUE=DURATION:PT1H",
              "X-PUBLISHED-TTL:PT1H"]
-    for date, tmax, tmin, icon, text in days:
+    for date, tmax, tmin, icon, text, notes in days:
         temps = "/".join(fmt(t) for t in (tmin, tmax) if t is not None) or "–"
         text = (text or "").strip().rstrip(".")
         title = f"{EMOJI.get(icon, FALLBACK_EMOJI)} {temps} {text}".rstrip()
@@ -127,10 +170,10 @@ def build(days, source):
                   f"DTSTART;VALUE=DATE:{date:%Y%m%d}",
                   f"DTEND;VALUE=DATE:{nxt:%Y%m%d}",
                   f"SUMMARY:{esc(title)}",
-                  f"DESCRIPTION:{esc('Source: ' + source)}",
+                  f"DESCRIPTION:{esc((notes + chr(10) + chr(10) if notes else '') + 'Source: ' + source)}",
                   "TRANSP:TRANSPARENT", "END:VEVENT"]
     lines.append("END:VCALENDAR")
-    return "\r\n".join(lines) + "\r\n"
+    return "\r\n".join(fold(l) for l in lines) + "\r\n"
 
 
 def main():
