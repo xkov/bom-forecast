@@ -103,6 +103,11 @@ def build(days, source):
     today = dt.datetime.now(TZ).date()
     days = sorted({d[0]: d for d in days}.values())
     days = [d for d in days if d[0] >= today][:7]
+    # Match the BOM app: once today's minimum has passed, BOM drops it,
+    # so show tonight's low (the next day's minimum) instead.
+    if len(days) > 1 and days[0][2] is None:
+        d = days[0]
+        days[0] = (d[0], d[1], days[1][2], d[3])
     stamp = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%dT%H%M%SZ")
     lines = ["BEGIN:VCALENDAR", "VERSION:2.0",
              "PRODID:-//bom-forecast//EN", "CALSCALE:GREGORIAN",
@@ -110,7 +115,8 @@ def build(days, source):
              "REFRESH-INTERVAL;VALUE=DURATION:PT1H",
              "X-PUBLISHED-TTL:PT1H"]
     for date, tmax, tmin, icon in days:
-        title = f"{EMOJI.get(icon, FALLBACK_EMOJI)} {fmt(tmax)}/{fmt(tmin)}"
+        temps = "/".join(fmt(t) for t in (tmin, tmax) if t is not None) or "–"
+        title = f"{EMOJI.get(icon, FALLBACK_EMOJI)} {temps}"
         nxt = date + dt.timedelta(days=1)
         lines += ["BEGIN:VEVENT",
                   f"UID:bom-forecast-{date:%Y%m%d}@bentleigh-east",
