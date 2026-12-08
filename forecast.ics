@@ -7,34 +7,23 @@ X-WR-TIMEZONE:Australia/Melbourne
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:bom-forecast-20261208@bentleigh-east
-DTSTAMP:20261208T113738Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:🌤️ 11°/20° Partly cloudy
-DESCRIPTION:Chance of rain: 5%\nPartly cloudy. Winds south to southwesterl
- y 15 to 20 km/h.\n\nData: Bentleigh East (BOM API)
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:bom-forecast-20261209@bentleigh-east
-DTSTAMP:20261208T113738Z
+DTSTAMP:20261208T214957Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:☁️ 11°/20° Cloudy
 DESCRIPTION:Chance of rain: 30%\nPossible rainfall: 0 to 1 mm\nCloudy. Med
  ium chance of showers in the southeast suburbs\, slight chance elsewhere.
-  Winds south to southwesterly 15 to 20 km/h turning westerly 15 to 25 km/
- h before dawn then tending west to southwesterly 25 to 35 km/h in the mid
- dle of the day.\n\nData: Bentleigh East (BOM API)
+  Winds west to southwesterly 25 to 35 km/h.\n\nData: Bentleigh East (BOM 
+ API)
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261210@bentleigh-east
-DTSTAMP:20261208T113738Z
+DTSTAMP:20261208T214957Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
-SUMMARY:☁️ 12°/22° Cloudy
+SUMMARY:☁️ 13°/22° Cloudy
 DESCRIPTION:Chance of rain: 30%\nPossible rainfall: 0 to 1 mm\nCloudy. Med
  ium chance of showers about the Dandenongs\, slight chance elsewhere. Win
  ds westerly 15 to 25 km/h shifting south to southeasterly 15 to 20 km/h d
@@ -43,42 +32,43 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261211@bentleigh-east
-DTSTAMP:20261208T113738Z
+DTSTAMP:20261208T214957Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:🌤️ 13°/24° Partly cloudy
-DESCRIPTION:Chance of rain: 5%\nPartly cloudy. Light winds becoming southe
- rly 15 to 20 km/h during the afternoon then becoming light during the eve
- ning.\n\nData: Bentleigh East (BOM API)
+DESCRIPTION:Chance of rain: 5%\nPartly cloudy. The chance of morning fog a
+ bout the nearby hills. Light winds becoming southerly 15 to 20 km/h durin
+ g the afternoon then becoming light during the evening.\n\nData: Bentleig
+ h East (BOM API)
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261212@bentleigh-east
-DTSTAMP:20261208T113738Z
+DTSTAMP:20261208T214957Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-SUMMARY:🌤️ 12°/35° Mostly sunny
-DESCRIPTION:Chance of rain: 5%\nMostly sunny. The chance of morning fog ab
- out the nearby hills. Light winds becoming north to northwesterly 15 to 2
- 0 km/h during the day then becoming light during the evening.\n\nData: Be
- ntleigh East (BOM API)
+SUMMARY:🌤️ 13°/35° Mostly sunny
+DESCRIPTION:Chance of rain: 5%\nThe chance of morning fog. Mostly sunny da
+ y. Light winds becoming north to northwesterly 15 to 20 km/h during the m
+ orning then tending north to northeasterly during the evening.\n\nData: B
+ entleigh East (BOM API)
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261213@bentleigh-east
-DTSTAMP:20261208T113738Z
+DTSTAMP:20261208T214957Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:🌧️ 23°/34° Shower or two
 DESCRIPTION:Chance of rain: 50%\nPossible rainfall: 0 to 2 mm\nPartly clou
- dy. Medium chance of showers. Winds north to northwesterly 15 to 20 km/h 
- shifting south to southwesterly during the day.\n\nData: Bentleigh East (
- BOM API)
+ dy. Medium chance of showers. The chance of a thunderstorm later in the d
+ ay. Winds northwest to northeasterly 15 to 20 km/h tending southeast to s
+ outhwesterly during the day.\n\nData: Bentleigh East (BOM API)
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261214@bentleigh-east
-DTSTAMP:20261208T113738Z
+DTSTAMP:20261208T214957Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:🌤️ 16°/25° Partly cloudy
@@ -86,6 +76,16 @@ DESCRIPTION:Chance of rain: 30%\nPossible rainfall: 0 to 1 mm\nSlight chan
  ce of a shower during the morning. Mostly sunny afternoon. Light winds be
  coming south to southwesterly 15 to 25 km/h during the morning.\n\nData: 
  Bentleigh East (BOM API)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bom-forecast-20261215@bentleigh-east
+DTSTAMP:20261208T214957Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:🌤️ 14°/22° Partly cloudy
+DESCRIPTION:Chance of rain: 10%\nPartly cloudy. Light winds becoming south
+ erly 15 to 25 km/h during the morning.\n\nData: Bentleigh East (BOM API)
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
