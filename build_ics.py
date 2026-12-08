@@ -53,6 +53,8 @@ def from_app_api():
         raise RuntimeError(f"{SUBURB} not found in BOM search")
     gh = hit["geohash"][:6]
     data = json.loads(get(f"{API}/locations/{gh}/forecasts/daily"))["data"]
+    # DEBUG: show what BOM sent for the first two days (see Actions log)
+    print("RAW BOM DATA:", json.dumps(data[:2], indent=1, ensure_ascii=False))
     days = []
     for d in data:
         # 'date' is the UTC instant of local midnight -> convert to local date
@@ -71,7 +73,7 @@ def from_app_api():
             "\n".join(parts), d.get("extended_text")]))
         days.append((date, d.get("temp_max"), d.get("temp_min"),
                      d.get("icon_descriptor"), d.get("short_text"), notes))
-    return days, f"{hit['name']} (BOM app API)"
+    return days, f"{hit['name']} (BOM API)"
 
 
 def from_ftp():
@@ -170,7 +172,7 @@ def build(days, source):
                   f"DTSTART;VALUE=DATE:{date:%Y%m%d}",
                   f"DTEND;VALUE=DATE:{nxt:%Y%m%d}",
                   f"SUMMARY:{esc(title)}",
-                  f"DESCRIPTION:{esc((notes + chr(10) + chr(10) if notes else '') + 'Source: ' + source)}",
+                  f"DESCRIPTION:{esc((notes + chr(10) + chr(10) if notes else '') + 'Data: ' + source)}",
                   "TRANSP:TRANSPARENT", "END:VEVENT"]
     lines.append("END:VCALENDAR")
     return "\r\n".join(fold(l) for l in lines) + "\r\n"
