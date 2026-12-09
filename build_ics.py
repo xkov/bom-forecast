@@ -52,9 +52,13 @@ def from_app_api():
     if hit is None:
         raise RuntimeError(f"{SUBURB} not found in BOM search")
     gh = hit["geohash"][:6]
-    data = json.loads(get(f"{API}/locations/{gh}/forecasts/daily"))["data"]
-    # DEBUG: show what BOM sent for the first two days (see Actions log)
+    resp = json.loads(get(f"{API}/locations/{gh}/forecasts/daily"))
+    data = resp["data"]
+    meta = resp.get("metadata") or {}
+    # DEBUG: show what BOM sent (see Actions log)
+    print("RAW BOM METADATA:", json.dumps(meta, indent=1, ensure_ascii=False))
     print("RAW BOM DATA:", json.dumps(data[:2], indent=1, ensure_ascii=False))
+    issued = parse_time(meta.get("issue_time"))
     days = []
     for d in data:
         # 'date' is the UTC instant of local midnight -> convert to local date
@@ -73,7 +77,7 @@ def from_app_api():
             "\n".join(parts), d.get("extended_text")]))
         days.append((date, d.get("temp_max"), d.get("temp_min"),
                      d.get("icon_descriptor"), d.get("short_text"), notes))
-    return days, f"{hit['name']} (BOM API)"
+    return days, f"{hit['name']} (BOM API)", issued
 
 
 def from_ftp():
@@ -85,6 +89,7 @@ def from_ftp():
         ftp.login()
         ftp.retrbinary("RETR /anon/gen/fwo/IDV10450.xml", buf.write)
     root = ET.fromstring(buf.getvalue())
+    issued = parse_time(root.findtext("amoc/issue-time-utc"))
     long_text = {}
     for area in root.iter("area"):
         if area.get("type") != "location" and \
@@ -119,8 +124,31 @@ def from_ftp():
                 days.append((date, float(tmax) if tmax else None,
                              float(tmin) if tmin else None, icon,
                              texts.get("precis"), notes))
-            return days, f"{FALLBACK_TOWN} (BOM FTP précis)"
+            return days, f"{FALLBACK_TOWN} (BOM FTP précis)", issued
     raise RuntimeError("Melbourne not found in IDV10450.xml")
+
+
+def parse_time(text):
+    """Parse an ISO timestamp from BOM into an aware datetime, or None."""
+    if not text:
+        return None
+    try:
+        t = dt.datetime.fromisoformat(text.replace("Z", "+00:00"))
+        return t if t.tzinfo else t.replace(tzinfo=dt.timezone.utc)
+    except ValueError:
+        return None
+
+
+def issued_text(issued):
+    """e.g. '5:00 pm AEDT' (with a date added if not issued today)."""
+    if issued is None:
+        return None
+    t = issued.astimezone(TZ)
+    h = t.hour % 12 or 12
+    clock = f"{h}:{t.minute:02d} {'am' if t.hour < 12 else 'pm'} {t.tzname()}"
+    if t.date() != dt.datetime.now(TZ).date():
+        clock = f"{t:%a} {t.day} {t:%b}, {clock}"
+    return clock
 
 
 def fmt(t):
@@ -146,7 +174,16 @@ def fold(line):
     return "\r\n".join(out)
 
 
-def build(days, source):
+def footer(notes, source, issued):
+    out = (notes + "\n\n") if notes else ""
+    out += "Data: " + source
+    when = issued_text(issued)
+    if when:
+        out += "\nForecast updated: " + when
+    return out
+
+
+def build(days, source, issued=None):
     today = dt.datetime.now(TZ).date()
     days = sorted({d[0]: d for d in days}.values())
     days = [d for d in days if d[0] >= today][:7]
@@ -172,7 +209,7 @@ def build(days, source):
                   f"DTSTART;VALUE=DATE:{date:%Y%m%d}",
                   f"DTEND;VALUE=DATE:{nxt:%Y%m%d}",
                   f"SUMMARY:{esc(title)}",
-                  f"DESCRIPTION:{esc((notes + chr(10) + chr(10) if notes else '') + 'Data: ' + source)}",
+                  f"DESCRIPTION:{esc(footer(notes, source, issued))}",
                   "TRANSP:TRANSPARENT", "END:VEVENT"]
     lines.append("END:VCALENDAR")
     return "\r\n".join(fold(l) for l in lines) + "\r\n"
@@ -180,12 +217,12 @@ def build(days, source):
 
 def main():
     try:
-        days, source = from_app_api()
+        days, source, issued = from_app_api()
         assert days
     except Exception as e:
         print(f"App API failed ({e!r}); falling back to FTP", file=sys.stderr)
-        days, source = from_ftp()
-    ics = build(days, source)
+        days, source, issued = from_ftp()
+    ics = build(days, source, issued)
     # keep file stable if only the timestamp would change
     try:
         old = open(OUT, encoding="utf-8").read()
