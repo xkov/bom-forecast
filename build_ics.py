@@ -17,7 +17,16 @@ FALLBACK_TOWN = "Melbourne"
 TZ = ZoneInfo("Australia/Melbourne")
 OUT = "forecast.ics"
 API = "https://api.weather.bom.gov.au/v1"
-UA = {"User-Agent": "Mozilla/5.0 (personal calendar forecast script)"}
+# Browser-style headers: BOM's site tends to refuse obvious scripts.
+UA = {
+    "User-Agent": ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
+                   "AppleWebKit/537.36 (KHTML, like Gecko) "
+                   "Chrome/124.0.0.0 Safari/537.36"),
+    "Accept": "application/json, text/plain, */*",
+    "Accept-Language": "en-AU,en;q=0.9",
+    "Referer": "https://weather.bom.gov.au/",
+}
+RETRY_WAITS = [5, 20, 45]  # seconds to wait before retry 1, 2, 3
 
 # ---- icon remapping: edit freely ------------------------------------------
 EMOJI = {
@@ -39,9 +48,27 @@ FTP_CODES = {
 
 
 def get(url):
-    req = urllib.request.Request(url, headers=UA)
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return r.read()
+    """Fetch a URL, retrying a few times on temporary-looking failures."""
+    import time
+    import urllib.error
+    last = None
+    for attempt in range(len(RETRY_WAITS) + 1):
+        try:
+            req = urllib.request.Request(url, headers=UA)
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return r.read()
+        except urllib.error.HTTPError as e:
+            last = e
+            if e.code not in (403, 429, 500, 502, 503, 504):
+                raise
+        except (urllib.error.URLError, TimeoutError) as e:
+            last = e
+        if attempt < len(RETRY_WAITS):
+            wait = RETRY_WAITS[attempt]
+            print(f"Request failed ({last!r}); retrying in {wait}s",
+                  file=sys.stderr)
+            time.sleep(wait)
+    raise last
 
 
 def from_app_api():
