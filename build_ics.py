@@ -15,6 +15,9 @@ SUBURB = "Bentleigh East"
 STATE = "VIC"
 FALLBACK_TOWN = "Melbourne"
 TZ = ZoneInfo("Australia/Melbourne")
+# BOM's suburb-level app feed currently refuses requests from GitHub (403),
+# so it is switched off. Set to True to try it first again.
+USE_APP_API = False
 OUT = "forecast.ics"
 API = "https://api.weather.bom.gov.au/v1"
 # Browser-style headers: BOM's site tends to refuse obvious scripts.
@@ -243,11 +246,15 @@ def build(days, source, issued=None):
 
 
 def main():
-    try:
-        days, source, issued = from_app_api()
-        assert days
-    except Exception as e:
-        print(f"App API failed ({e!r}); falling back to FTP", file=sys.stderr)
+    days = None
+    if USE_APP_API:
+        try:
+            days, source, issued = from_app_api()
+            assert days
+        except Exception as e:
+            print(f"App API failed ({e!r}); using FTP", file=sys.stderr)
+            days = None
+    if not days:
         days, source, issued = from_ftp()
     ics = build(days, source, issued)
     # keep file stable if only the timestamp would change
