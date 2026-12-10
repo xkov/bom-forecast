@@ -1,6 +1,6 @@
 # BOM Forecast Calendar
 
-A 7-day weather forecast for Melbourne, shown as all-day events in a subscribed calendar. The data comes from the Australian Bureau of Meteorology (BOM).
+A 7-day weather forecast for Melbourne, shown as all-day events in a subscribed calendar for Apple devices. The data comes from the Australian Bureau of Meteorology (BOM). Currently works for Melbourne, VIC only.
 
 Each event looks like this:
 
@@ -8,7 +8,7 @@ Each event looks like this:
 ⛅ 11°/20° Showers increasing
 ```
 
-Open an event to see the chance of rain, possible rainfall, the longer forecast text and when BOM issued the forecast.
+Open an event to see: the chance of rain, possible rainfall, the longer forecast text and when BOM issued the forecast.
 
 ## How it works
 
