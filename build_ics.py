@@ -17,7 +17,7 @@ FALLBACK_TOWN = "Melbourne"
 TZ = ZoneInfo("Australia/Melbourne")
 # BOM's suburb-level app feed currently refuses requests from GitHub (403),
 # so it is switched off. Set to True to try it first again.
-USE_APP_API = True
+USE_APP_API = False
 OUT = "forecast.ics"
 API = "https://api.weather.bom.gov.au/v1"
 # Browser-style headers: BOM's site tends to refuse obvious scripts.
