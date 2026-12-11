@@ -7,30 +7,20 @@ X-WR-TIMEZONE:Australia/Melbourne
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:bom-forecast-20261211@bentleigh-east
-DTSTAMP:20261211T110051Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:⛅ 14° Mostly clear
-DESCRIPTION:Chance of rain: 0%\nMostly clear. Light winds.\n\nData: Melbou
- rne (BOM FTP précis)\nForecast updated: 9:56 pm AEDT
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:bom-forecast-20261212@bentleigh-east
-DTSTAMP:20261211T110051Z
+DTSTAMP:20261211T130052Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:⛅ 14°/33° Cloud clearing
 DESCRIPTION:Chance of rain: 5%\nCloud clearing. The chance of fog in the e
  arly morning\, mainly about the nearby hills. Light winds becoming northw
  est to northeasterly 15 to 25 km/h in the middle of the day.\n\nData: Mel
- bourne (BOM FTP précis)\nForecast updated: 9:56 pm AEDT
+ bourne (BOM FTP précis)\nForecast updated: Fri 11 Dec\, 9:56 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261213@bentleigh-east
-DTSTAMP:20261211T110051Z
+DTSTAMP:20261211T130052Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:🌧️ 20°/29° Shower or two
@@ -39,12 +29,12 @@ DESCRIPTION:Chance of rain: 70%\nPossible rainfall: 0 to 4 mm\nPartly clou
  e chance of a thunderstorm in the afternoon. Winds west to northwesterly 
  15 to 20 km/h tending southeast to southwesterly in the middle of the day
   then becoming light in the late evening.\n\nData: Melbourne (BOM FTP pr
- écis)\nForecast updated: 9:56 pm AEDT
+ écis)\nForecast updated: Fri 11 Dec\, 9:56 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261214@bentleigh-east
-DTSTAMP:20261211T110051Z
+DTSTAMP:20261211T130052Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:⛅ 17°/26° Partly cloudy
@@ -52,41 +42,53 @@ DESCRIPTION:Chance of rain: 10%\nPartly cloudy. Slight chance of a shower
  about the Dandenongs in the morning. Near zero chance of rain elsewhere. 
  Light winds becoming south to southwesterly 15 to 25 km/h during the day 
  then tending south to southeasterly 15 to 20 km/h during the evening.\n\n
- Data: Melbourne (BOM FTP précis)\nForecast updated: 9:56 pm AEDT
+ Data: Melbourne (BOM FTP précis)\nForecast updated: Fri 11 Dec\, 9:56 pm
+  AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261215@bentleigh-east
-DTSTAMP:20261211T110051Z
+DTSTAMP:20261211T130052Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:⛅ 15°/22° Partly cloudy
 DESCRIPTION:Chance of rain: 10%\nThe chance of morning fog. Mostly sunny a
  fternoon. Light winds becoming southerly 15 to 25 km/h during the day the
  n becoming light during the evening.\n\nData: Melbourne (BOM FTP précis)
- \nForecast updated: 9:56 pm AEDT
+ \nForecast updated: Fri 11 Dec\, 9:56 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261216@bentleigh-east
-DTSTAMP:20261211T110051Z
+DTSTAMP:20261211T130052Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:⛅ 14°/23° Cloud clearing
 DESCRIPTION:Chance of rain: 5%\nCloud clearing. Light winds becoming south
  erly 15 to 20 km/h during the day.\n\nData: Melbourne (BOM FTP précis)\n
- Forecast updated: 9:56 pm AEDT
+ Forecast updated: Fri 11 Dec\, 9:56 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261217@bentleigh-east
-DTSTAMP:20261211T110051Z
+DTSTAMP:20261211T130052Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:⛅ 14°/25° Mostly sunny
 DESCRIPTION:Chance of rain: 20%\nMostly sunny. Slight chance of a shower. 
  Light winds becoming southerly 15 to 25 km/h during the day.\n\nData: Mel
- bourne (BOM FTP précis)\nForecast updated: 9:56 pm AEDT
+ bourne (BOM FTP précis)\nForecast updated: Fri 11 Dec\, 9:56 pm AEDT
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bom-forecast-20261218@bentleigh-east
+DTSTAMP:20261211T130052Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:⛅ 15°/19° Partly cloudy
+DESCRIPTION:Chance of rain: 10%\nPartly cloudy. Winds southerly 20 to 30 k
+ m/h.\n\nData: Melbourne (BOM FTP précis)\nForecast updated: Fri 11 Dec\,
+  9:56 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
