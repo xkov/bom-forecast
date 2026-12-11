@@ -8,7 +8,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:bom-forecast-20261212@bentleigh-east
-DTSTAMP:20261211T180050Z
+DTSTAMP:20261211T200100Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:⛅ 20°/33° Cloud clearing
@@ -16,12 +16,12 @@ DESCRIPTION:Chance of rain: 5%\nCloud clearing. The chance of fog early th
  is morning\, mainly about the nearby hills. Winds northwest to northeaste
  rly 15 to 25 km/h tending southeast to southwesterly in the late afternoo
  n then tending northwest to northeasterly 15 to 20 km/h in the late eveni
- ng.\n\nData: Melbourne (BOM FTP précis)\nForecast updated: 4:05 am AEDT
+ ng.\n\nData: Melbourne (BOM FTP précis)\nForecast updated: 6:56 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261213@bentleigh-east
-DTSTAMP:20261211T180050Z
+DTSTAMP:20261211T200100Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:🌧️ 20°/29° Shower or two
@@ -30,12 +30,12 @@ DESCRIPTION:Chance of rain: 70%\nPossible rainfall: 0 to 4 mm\nPartly clou
  e chance of a thunderstorm in the morning and afternoon. Winds west to no
  rthwesterly 15 to 20 km/h tending southeast to southwesterly in the middl
  e of the day then becoming light in the late evening.\n\nData: Melbourne 
- (BOM FTP précis)\nForecast updated: 4:05 am AEDT
+ (BOM FTP précis)\nForecast updated: 6:56 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261214@bentleigh-east
-DTSTAMP:20261211T180050Z
+DTSTAMP:20261211T200100Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:⛅ 17°/26° Partly cloudy
@@ -43,51 +43,51 @@ DESCRIPTION:Chance of rain: 10%\nPartly cloudy. Slight chance of a shower
  about the Dandenongs in the morning. Near zero chance of rain elsewhere. 
  Light winds becoming south to southwesterly 15 to 25 km/h during the day 
  then tending south to southeasterly 15 to 20 km/h during the evening.\n\n
- Data: Melbourne (BOM FTP précis)\nForecast updated: 4:05 am AEDT
+ Data: Melbourne (BOM FTP précis)\nForecast updated: 6:56 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261215@bentleigh-east
-DTSTAMP:20261211T180050Z
+DTSTAMP:20261211T200100Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:⛅ 15°/22° Partly cloudy
 DESCRIPTION:Chance of rain: 5%\nPartly cloudy. The chance of fog in the mo
  rning\, mainly about the nearby hills. Light winds becoming southerly 15 
  to 25 km/h during the day then becoming light during the evening.\n\nData
- : Melbourne (BOM FTP précis)\nForecast updated: 4:05 am AEDT
+ : Melbourne (BOM FTP précis)\nForecast updated: 6:56 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261216@bentleigh-east
-DTSTAMP:20261211T180050Z
+DTSTAMP:20261211T200100Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:⛅ 14°/23° Cloud clearing
 DESCRIPTION:Chance of rain: 5%\nCloud clearing. Light winds becoming south
  erly 15 to 20 km/h during the day.\n\nData: Melbourne (BOM FTP précis)\n
- Forecast updated: 4:05 am AEDT
+ Forecast updated: 6:56 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261217@bentleigh-east
-DTSTAMP:20261211T180050Z
+DTSTAMP:20261211T200100Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:⛅ 14°/25° Mostly sunny
 DESCRIPTION:Chance of rain: 20%\nMostly sunny. Slight chance of a shower. 
  Light winds becoming southerly 15 to 25 km/h during the day.\n\nData: Mel
- bourne (BOM FTP précis)\nForecast updated: 4:05 am AEDT
+ bourne (BOM FTP précis)\nForecast updated: 6:56 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261218@bentleigh-east
-DTSTAMP:20261211T180050Z
+DTSTAMP:20261211T200100Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:⛅ 15°/19° Partly cloudy
 DESCRIPTION:Chance of rain: 10%\nPartly cloudy. Winds southerly 20 to 30 k
- m/h.\n\nData: Melbourne (BOM FTP précis)\nForecast updated: 4:05 am AEDT
+ m/h.\n\nData: Melbourne (BOM FTP précis)\nForecast updated: 6:56 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
