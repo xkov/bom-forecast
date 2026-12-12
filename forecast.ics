@@ -8,19 +8,18 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:bom-forecast-20261212@bentleigh-east
-DTSTAMP:20261212T080048Z
+DTSTAMP:20261212T110048Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:🌙 20° Clear
-DESCRIPTION:Chance of rain: 0%\nClear. Winds northwest to southwesterly 15
-  to 25 km/h tending southeast to southwesterly 15 to 20 km/h in the eveni
- ng then tending northwest to northeasterly in the late evening.\n\nData: 
- Melbourne (BOM FTP précis)\nForecast updated: 6:31 pm AEDT
+DESCRIPTION:Chance of rain: 0%\nClear. Winds northwest to northeasterly 15
+  to 20 km/h.\n\nData: Melbourne (BOM FTP précis)\nForecast updated: 9:56
+  pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261213@bentleigh-east
-DTSTAMP:20261212T080048Z
+DTSTAMP:20261212T110048Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:🌧️ 20°/29° Shower or two
@@ -29,12 +28,12 @@ DESCRIPTION:Chance of rain: 70%\nPossible rainfall: 0 to 3 mm\nPartly clou
  e chance of a thunderstorm in the morning and afternoon. Winds north to n
  orthwesterly 15 to 20 km/h tending southeast to southwesterly 15 to 25 km
  /h in the morning then becoming light in the late evening.\n\nData: Melbo
- urne (BOM FTP précis)\nForecast updated: 6:31 pm AEDT
+ urne (BOM FTP précis)\nForecast updated: 9:56 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261214@bentleigh-east
-DTSTAMP:20261212T080048Z
+DTSTAMP:20261212T110048Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:⛅ 17°/26° Partly cloudy
@@ -42,51 +41,51 @@ DESCRIPTION:Chance of rain: 10%\nPartly cloudy. Slight chance of a shower
  in the northeast suburbs in the early morning. Near zero chance of rain e
  lsewhere. Light winds becoming south to southwesterly 15 to 25 km/h in th
  e middle of the day then tending south to southeasterly in the evening.\n
- \nData: Melbourne (BOM FTP précis)\nForecast updated: 6:31 pm AEDT
+ \nData: Melbourne (BOM FTP précis)\nForecast updated: 9:56 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261215@bentleigh-east
-DTSTAMP:20261212T080048Z
+DTSTAMP:20261212T110048Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:⛅ 15°/22° Partly cloudy
 DESCRIPTION:Chance of rain: 10%\nPartly cloudy. The chance of morning fog 
  about the nearby hills. Light winds becoming southerly 20 to 30 km/h duri
- ng the morning.\n\nData: Melbourne (BOM FTP précis)\nForecast updated: 6
- :31 pm AEDT
+ ng the morning.\n\nData: Melbourne (BOM FTP précis)\nForecast updated: 9
+ :56 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261216@bentleigh-east
-DTSTAMP:20261212T080048Z
+DTSTAMP:20261212T110048Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:⛅ 14°/23° Cloud clearing
 DESCRIPTION:Chance of rain: 5%\nCloud clearing. Light winds becoming south
  erly 15 to 25 km/h during the morning then becoming light during the even
- ing.\n\nData: Melbourne (BOM FTP précis)\nForecast updated: 6:31 pm AEDT
+ ing.\n\nData: Melbourne (BOM FTP précis)\nForecast updated: 9:56 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261217@bentleigh-east
-DTSTAMP:20261212T080048Z
+DTSTAMP:20261212T110048Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:⛅ 15°/25° Mostly sunny
 DESCRIPTION:Chance of rain: 20%\nMostly sunny. Slight chance of a shower. 
  Light winds becoming south to southwesterly 20 to 30 km/h during the morn
- ing.\n\nData: Melbourne (BOM FTP précis)\nForecast updated: 6:31 pm AEDT
+ ing.\n\nData: Melbourne (BOM FTP précis)\nForecast updated: 9:56 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261218@bentleigh-east
-DTSTAMP:20261212T080048Z
+DTSTAMP:20261212T110048Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:☁️ 14°/21° Cloudy
 DESCRIPTION:Chance of rain: 10%\nCloudy. Winds southerly 20 to 30 km/h.\n\
- nData: Melbourne (BOM FTP précis)\nForecast updated: 6:31 pm AEDT
+ nData: Melbourne (BOM FTP précis)\nForecast updated: 9:56 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
