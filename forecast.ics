@@ -8,88 +8,82 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:bom-forecast-20261213@bentleigh-east
-DTSTAMP:20261212T130049Z
+DTSTAMP:20261212T180057Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
-SUMMARY:🌧️ 20°/29° Shower or two
+SUMMARY:🌧️ 17°/29° Shower or two
 DESCRIPTION:Chance of rain: 70%\nPossible rainfall: 0 to 3 mm\nPartly clou
- dy. High chance of showers\, most likely in the afternoon and evening. Th
- e chance of a thunderstorm in the morning and afternoon. Winds north to n
- orthwesterly 15 to 20 km/h tending southeast to southwesterly 15 to 25 km
- /h in the morning then becoming light in the late evening.\n\nData: Melbo
- urne (BOM FTP précis)\nForecast updated: Sat 12 Dec\, 9:56 pm AEDT
+ dy. Medium chance of showers. The chance of a thunderstorm during the mor
+ ning and afternoon. Light winds becoming southeast to southwesterly 15 to
+  25 km/h in the middle of the day then becoming light in the late evening
+ .\n\nData: Melbourne (BOM FTP précis)\nForecast updated: 4:05 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261214@bentleigh-east
-DTSTAMP:20261212T130049Z
+DTSTAMP:20261212T180057Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
-SUMMARY:⛅ 17°/26° Partly cloudy
-DESCRIPTION:Chance of rain: 10%\nPartly cloudy. Slight chance of a shower 
- in the northeast suburbs in the early morning. Near zero chance of rain e
- lsewhere. Light winds becoming south to southwesterly 15 to 25 km/h in th
- e middle of the day then tending south to southeasterly in the evening.\n
- \nData: Melbourne (BOM FTP précis)\nForecast updated: Sat 12 Dec\, 9:56 
- pm AEDT
+SUMMARY:⛅ 17°/25° Partly cloudy
+DESCRIPTION:Chance of rain: 10%\nPartly cloudy. Light winds becoming south
+  to southwesterly 15 to 25 km/h in the middle of the day then tending sou
+ th to southeasterly in the evening.\n\nData: Melbourne (BOM FTP précis)\
+ nForecast updated: 4:05 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261215@bentleigh-east
-DTSTAMP:20261212T130049Z
+DTSTAMP:20261212T180057Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:⛅ 15°/22° Partly cloudy
 DESCRIPTION:Chance of rain: 10%\nPartly cloudy. The chance of morning fog 
  about the nearby hills. Light winds becoming southerly 20 to 30 km/h duri
- ng the morning.\n\nData: Melbourne (BOM FTP précis)\nForecast updated: S
- at 12 Dec\, 9:56 pm AEDT
+ ng the morning.\n\nData: Melbourne (BOM FTP précis)\nForecast updated: 4
+ :05 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261216@bentleigh-east
-DTSTAMP:20261212T130049Z
+DTSTAMP:20261212T180057Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-SUMMARY:⛅ 14°/23° Cloud clearing
-DESCRIPTION:Chance of rain: 5%\nCloud clearing. Light winds becoming south
- erly 15 to 25 km/h during the morning then becoming light during the even
- ing.\n\nData: Melbourne (BOM FTP précis)\nForecast updated: Sat 12 Dec\,
-  9:56 pm AEDT
+SUMMARY:⛅ 14°/24° Mostly sunny
+DESCRIPTION:Chance of rain: 5%\nMostly sunny. Light winds becoming souther
+ ly 15 to 25 km/h during the morning then becoming light during the evenin
+ g.\n\nData: Melbourne (BOM FTP précis)\nForecast updated: 4:05 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261217@bentleigh-east
-DTSTAMP:20261212T130049Z
+DTSTAMP:20261212T180057Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
-SUMMARY:⛅ 15°/25° Mostly sunny
-DESCRIPTION:Chance of rain: 20%\nMostly sunny. Slight chance of a shower. 
- Light winds becoming south to southwesterly 20 to 30 km/h during the morn
- ing.\n\nData: Melbourne (BOM FTP précis)\nForecast updated: Sat 12 Dec\,
-  9:56 pm AEDT
+SUMMARY:⛅ 16°/27° Partly cloudy
+DESCRIPTION:Chance of rain: 30%\nPossible rainfall: 0 to 1 mm\nPartly clou
+ dy. Slight chance of a shower. Light winds becoming southerly 20 to 30 km
+ /h during the day.\n\nData: Melbourne (BOM FTP précis)\nForecast updated
+ : 4:05 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261218@bentleigh-east
-DTSTAMP:20261212T130049Z
+DTSTAMP:20261212T180057Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:☁️ 14°/21° Cloudy
-DESCRIPTION:Chance of rain: 10%\nCloudy. Winds southerly 20 to 30 km/h.\n\
- nData: Melbourne (BOM FTP précis)\nForecast updated: Sat 12 Dec\, 9:56 p
- m AEDT
+DESCRIPTION:Chance of rain: 5%\nPartly cloudy. Winds southerly 20 to 30 km
+ /h.\n\nData: Melbourne (BOM FTP précis)\nForecast updated: 4:05 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261219@bentleigh-east
-DTSTAMP:20261212T130049Z
+DTSTAMP:20261212T180057Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-SUMMARY:⛅ 13°/20° Partly cloudy
+SUMMARY:⛅ 14°/21° Partly cloudy
 DESCRIPTION:Chance of rain: 5%\nPartly cloudy. Winds southerly 15 to 25 km
- /h.\n\nData: Melbourne (BOM FTP précis)\nForecast updated: Sat 12 Dec\, 
- 9:56 pm AEDT
+ /h.\n\nData: Melbourne (BOM FTP précis)\nForecast updated: 4:05 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
