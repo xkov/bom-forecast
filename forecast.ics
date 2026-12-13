@@ -8,55 +8,55 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:bom-forecast-20261213@bentleigh-east
-DTSTAMP:20261213T110054Z
+DTSTAMP:20261213T120050Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:🌧️ 16°/26° Partly cloudy
 DESCRIPTION:Chance of rain: 66%\n50% chance of at least 0.9 mm\n25% chance
   of at least 3.5 mm\n10% chance of at least 7.6 mm\nPartly cloudy. Slight
   chance of a shower. Light winds.\n\nData: Bentleigh East (BOM API)\nFore
- cast updated: 9:36 pm AEDT
+ cast updated: 10:59 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261214@bentleigh-east
-DTSTAMP:20261213T110054Z
+DTSTAMP:20261213T120050Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:☁️ 16°/25° Partly cloudy
 DESCRIPTION:Chance of rain: 9%\nPartly cloudy. Light winds becoming south 
  to southwesterly 15 to 25 km/h in the morning then tending south to south
  easterly in the evening.\n\nData: Bentleigh East (BOM API)\nForecast upda
- ted: 9:36 pm AEDT
+ ted: 10:59 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261215@bentleigh-east
-DTSTAMP:20261213T110054Z
+DTSTAMP:20261213T120050Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:☁️ 14°/23° Partly cloudy
 DESCRIPTION:Chance of rain: 9%\nPartly cloudy. The chance of fog about the
   nearby hills in the early morning. Light winds becoming south to southwe
  sterly 15 to 25 km/h in the morning then becoming light in the late eveni
- ng.\n\nData: Bentleigh East (BOM API)\nForecast updated: 9:36 pm AEDT
+ ng.\n\nData: Bentleigh East (BOM API)\nForecast updated: 10:59 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261216@bentleigh-east
-DTSTAMP:20261213T110054Z
+DTSTAMP:20261213T120050Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:☀️ 13°/26° Mostly sunny
 DESCRIPTION:Chance of rain: 2%\nMostly sunny. The chance of morning fog in
   the northwest suburbs. Light winds becoming southerly 15 to 20 km/h duri
  ng the day then becoming light during the evening.\n\nData: Bentleigh Eas
- t (BOM API)\nForecast updated: 9:36 pm AEDT
+ t (BOM API)\nForecast updated: 10:59 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261217@bentleigh-east
-DTSTAMP:20261213T110054Z
+DTSTAMP:20261213T120050Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:⛅ 15°/30° Sunny morning
@@ -65,38 +65,38 @@ DESCRIPTION:Chance of rain: 28%\n25% chance of at least 0.3 mm\n10% chance
  rnoon and evening. The chance of a thunderstorm in the afternoon. Light w
  inds becoming northwest to southwesterly 15 to 20 km/h during the morning
   then tending south to southwesterly 25 to 35 km/h during the day.\n\nDat
- a: Bentleigh East (BOM API)\nForecast updated: 9:36 pm AEDT
+ a: Bentleigh East (BOM API)\nForecast updated: 10:59 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261218@bentleigh-east
-DTSTAMP:20261213T110054Z
+DTSTAMP:20261213T120050Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:☁️ 13°/21° Cloudy
 DESCRIPTION:Chance of rain: 7%\nCloudy. Winds southerly 20 to 30 km/h.\n\n
- Data: Bentleigh East (BOM API)\nForecast updated: 9:36 pm AEDT
+ Data: Bentleigh East (BOM API)\nForecast updated: 10:59 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261219@bentleigh-east
-DTSTAMP:20261213T110054Z
+DTSTAMP:20261213T120050Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:⛅ 13°/24° Partly cloudy
 DESCRIPTION:Chance of rain: 5%\nPartly cloudy. Winds southerly 15 to 25 km
- /h.\n\nData: Bentleigh East (BOM API)\nForecast updated: 9:36 pm AEDT
+ /h.\n\nData: Bentleigh East (BOM API)\nForecast updated: 10:59 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261220@bentleigh-east
-DTSTAMP:20261213T110054Z
+DTSTAMP:20261213T120050Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:⛅ 14°/26° Partly cloudy
 DESCRIPTION:Chance of rain: 4%\nPartly cloudy. Light winds becoming southe
  rly 15 to 25 km/h during the day.\n\nData: Bentleigh East (BOM API)\nFore
- cast updated: 9:36 pm AEDT
+ cast updated: 10:59 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
