@@ -20,6 +20,7 @@ TZ = ZoneInfo("Australia/Melbourne")
 # Set to False to skip the suburb API and always use the FTP feed.
 USE_NEW_API = True
 OUT = "forecast.ics"
+DAYS_TO_SHOW = 8  # today + 7 days ahead, as the BOM app shows
 API = "https://api.bom.gov.au/apikey/v1"
 # Browser-style headers: BOM's site tends to refuse obvious scripts.
 UA = {
@@ -304,7 +305,7 @@ def footer(notes, source, issued):
 def build(days, source, issued=None):
     today = dt.datetime.now(TZ).date()
     days = sorted({d[0]: d for d in days}.values())
-    days = [d for d in days if d[0] >= today][:7]
+    days = [d for d in days if d[0] >= today][:DAYS_TO_SHOW]
     # Match the BOM app: once today's minimum has passed, BOM drops it,
     # so show tonight's low (the next day's minimum) instead.
     if len(days) > 1 and days[0][2] is None:
