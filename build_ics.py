@@ -91,29 +91,53 @@ def mm(v):
     return f"{v:.1f}".rstrip("0").rstrip(".")
 
 
-def fetch_area_texts(place_id, tz, zone):
+def try_get(url):
+    """get() that logs the failing address instead of raising."""
+    try:
+        return json.loads(get(url))
+    except Exception as e:
+        print(f"FAILED {e!r}: {url}", file=sys.stderr)
+        return None
+
+
+def fetch_area_texts(place, tz, zone):
     """Longer 'Melbourne area' style text per local date (best effort)."""
-    details = json.loads(get(
-        f"{API}/locations/places/details/place/{place_id}"))["place"]
-    hier = details.get("location_hierarchy") or {}
+    pid = place["id"]
+    base = f"{API}/locations/places/details/place/{pid}"
+    extra = urllib.parse.urlencode({
+        "filter": "nearby_type:bom_stn,elevation:300,"
+                  "capability:SENSOR_TEMPERATURE_DB,match_coastal_status:true",
+        "radius": 100000, "nearby_limit": 10, "timezone": tz})
+    details = None
+    for url in (base, f"{base}?{extra}"):
+        resp = try_get(url)
+        if resp and resp.get("place"):
+            details = resp["place"]
+            break
+    hier = (details or {}).get("location_hierarchy") or {}
+    print("HIERARCHY:", json.dumps(
+        {k: hier.get(k) for k in ("metropolitan", "precis_fcst")},
+        ensure_ascii=False))
     metro = hier.get("metropolitan") or []
-    area = next((m for m in metro
-                 if m.get("description", "").endswith("Area")), None)
-    if area is None and metro:
-        area = metro[0]
-    if area is None:
-        area = hier.get("precis_fcst")
-    if not area:
-        return {}
-    q = urllib.parse.urlencode({"aac": area["aac"], "timezone": tz})
-    resp = json.loads(get(f"{API}/forecasts/texts?{q}"))
-    out = {}
-    for d in (resp.get("fcst") or {}).get("daily", []):
-        sa = ((d.get("atm") or {}).get("surf_air") or {})
-        t = (sa.get("weather") or {}).get("metropolitan_text")
-        if t and d.get("date_utc"):
-            out[local_date(d["date_utc"], zone)] = t
-    return out
+    areas = sorted(metro, key=lambda m: not m.get("description", "")
+                   .endswith("Area"))
+    if hier.get("precis_fcst"):
+        areas.append(hier["precis_fcst"])
+    for area in areas:
+        q = urllib.parse.urlencode({"aac": area["aac"], "timezone": tz})
+        resp = try_get(f"{API}/forecasts/texts?{q}")
+        if not resp:
+            continue
+        out = {}
+        for d in (resp.get("fcst") or {}).get("daily", []):
+            sa = ((d.get("atm") or {}).get("surf_air") or {})
+            t = (sa.get("weather") or {}).get("metropolitan_text")
+            if t and d.get("date_utc"):
+                out[local_date(d["date_utc"], zone)] = t
+        if out:
+            print("TEXT AREA:", area)
+            return out
+    return {}
 
 
 def from_new_api():
@@ -142,7 +166,7 @@ def from_new_api():
     print("RAW BOM DAY 1:", json.dumps(daily[:1], ensure_ascii=False))
 
     try:
-        texts = fetch_area_texts(place["id"], tz, zone)
+        texts = fetch_area_texts(place, tz, zone)
     except Exception as e:  # long text is a bonus; don't fail the build
         print(f"Area text unavailable ({e!r})", file=sys.stderr)
         texts = {}
