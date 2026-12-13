@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
 """Builds forecast.ics (7-day BOM forecast, one all-day event per day).
 
-Source 1: BOM app JSON API (suburb-level, unofficial/undocumented).
+Source 1: BOM's newer place/grid JSON API (suburb-level, undocumented).
 Source 2: BOM anonymous FTP précis XML for Melbourne (official, fallback).
 """
 import datetime as dt
 import json
+import re
 import sys
 import urllib.parse
 import urllib.request
@@ -15,11 +16,11 @@ SUBURB = "Bentleigh East"
 STATE = "VIC"
 FALLBACK_TOWN = "Melbourne"
 TZ = ZoneInfo("Australia/Melbourne")
-# BOM's suburb-level app feed currently refuses requests from GitHub (403),
-# so it is switched off. Set to True to try it first again.
-USE_APP_API = False
+# Try BOM's suburb-level API first; on any failure use the Melbourne FTP feed.
+# Set to False to skip the suburb API and always use the FTP feed.
+USE_NEW_API = True
 OUT = "forecast.ics"
-API = "https://api.weather.bom.gov.au/v1"
+API = "https://api.bom.gov.au/apikey/v1"
 # Browser-style headers: BOM's site tends to refuse obvious scripts.
 UA = {
     "User-Agent": ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
@@ -29,7 +30,7 @@ UA = {
     "Accept-Language": "en-AU,en;q=0.9",
     "Referer": "https://weather.bom.gov.au/",
 }
-RETRY_WAITS = [5, 20, 45]  # seconds to wait before retry 1, 2, 3
+RETRY_WAITS = [3, 10]  # seconds to wait before retry 1, 2
 
 # ---- icon remapping: edit freely ------------------------------------------
 EMOJI = {
@@ -74,40 +75,101 @@ def get(url):
     raise last
 
 
-def from_app_api():
-    q = urllib.parse.urlencode({"search": SUBURB})
-    hits = json.loads(get(f"{API}/locations?{q}"))["data"]
-    hit = next((h for h in hits if h.get("state") == STATE
-                and h["name"].lower() == SUBURB.lower()), None)
-    if hit is None:
-        raise RuntimeError(f"{SUBURB} not found in BOM search")
-    gh = hit["geohash"][:6]
-    resp = json.loads(get(f"{API}/locations/{gh}/forecasts/daily"))
-    data = resp["data"]
-    meta = resp.get("metadata") or {}
+def local_date(date_utc, zone):
+    """BOM 'date_utc' is the UTC instant of local midnight -> local date."""
+    utc = dt.datetime.fromisoformat(date_utc.replace("Z", "+00:00"))
+    return (utc.astimezone(zone) + dt.timedelta(hours=12)).date()
+
+
+def first_sentence(text):
+    if not text:
+        return None
+    return re.split(r"(?<=[.!?])\s", text.strip())[0].rstrip(".") or None
+
+
+def mm(v):
+    return f"{v:.1f}".rstrip("0").rstrip(".")
+
+
+def fetch_area_texts(place_id, tz, zone):
+    """Longer 'Melbourne area' style text per local date (best effort)."""
+    details = json.loads(get(
+        f"{API}/locations/places/details/place/{place_id}"))["place"]
+    hier = details.get("location_hierarchy") or {}
+    metro = hier.get("metropolitan") or []
+    area = next((m for m in metro
+                 if m.get("description", "").endswith("Area")), None)
+    if area is None and metro:
+        area = metro[0]
+    if area is None:
+        area = hier.get("precis_fcst")
+    if not area:
+        return {}
+    q = urllib.parse.urlencode({"aac": area["aac"], "timezone": tz})
+    resp = json.loads(get(f"{API}/forecasts/texts?{q}"))
+    out = {}
+    for d in (resp.get("fcst") or {}).get("daily", []):
+        sa = ((d.get("atm") or {}).get("surf_air") or {})
+        t = (sa.get("weather") or {}).get("metropolitan_text")
+        if t and d.get("date_utc"):
+            out[local_date(d["date_utc"], zone)] = t
+    return out
+
+
+def from_new_api():
+    q = urllib.parse.urlencode({
+        "name": f"{SUBURB} {STATE}", "limit": 5, "website-sort": "true",
+        "include-states": "true", "include-districts": "true"})
+    cands = json.loads(get(
+        f"{API}/locations/places/autocomplete?{q}"))["candidates"]
+    place = next((c for c in cands if c.get("type") == "place"
+                  and c.get("state") == STATE
+                  and c["name"].lower() == SUBURB.lower()), None)
+    if place is None:
+        raise RuntimeError(f"{SUBURB} not found in BOM place search")
+    grid = place["gridcells"]["forecast"]
+    tz = place.get("timezone") or TZ.key
+    zone = ZoneInfo(tz)
+    print("PLACE:", place["id"], grid, tz)
+
+    q = urllib.parse.urlencode({"timezone": tz})
+    resp = json.loads(get(
+        f"{API}/forecasts/daily/{grid['x']}/{grid['y']}?{q}"))
+    issued = parse_time((resp.get("meta") or {}).get("issue_time_utc"))
+    daily = (resp.get("fcst") or {}).get("daily") or []
     # DEBUG: show what BOM sent (see Actions log)
-    print("RAW BOM METADATA:", json.dumps(meta, indent=1, ensure_ascii=False))
-    print("RAW BOM DATA:", json.dumps(data[:2], indent=1, ensure_ascii=False))
-    issued = parse_time(meta.get("issue_time"))
+    print("RAW BOM META:", json.dumps(resp.get("meta"), ensure_ascii=False))
+    print("RAW BOM DAY 1:", json.dumps(daily[:1], ensure_ascii=False))
+
+    try:
+        texts = fetch_area_texts(place["id"], tz, zone)
+    except Exception as e:  # long text is a bonus; don't fail the build
+        print(f"Area text unavailable ({e!r})", file=sys.stderr)
+        texts = {}
+
     days = []
-    for d in data:
-        # 'date' is the UTC instant of local midnight -> convert to local date
-        utc = dt.datetime.fromisoformat(d["date"].replace("Z", "+00:00"))
-        local = utc.astimezone(TZ)
-        date = (local + dt.timedelta(hours=12)).date()  # robust to DST edges
-        rain = d.get("rain") or {}
-        amt = rain.get("amount") or {}
-        parts = []
-        if rain.get("chance") is not None:
-            parts.append(f"Chance of rain: {rain['chance']}%")
-        if amt.get("max") is not None:
-            parts.append(f"Possible rainfall: {amt.get('min') or 0} to "
-                         f"{amt['max']} mm")
-        notes = "\n".join(filter(None, [
-            "\n".join(parts), d.get("extended_text")]))
-        days.append((date, d.get("temp_max"), d.get("temp_min"),
-                     d.get("icon_descriptor"), d.get("short_text"), notes))
-    return days, f"{hit['name']} (BOM API)", issued
+    for d in daily:
+        date = local_date(d["date_utc"], zone)
+        sa = (d.get("atm") or {}).get("surf_air") or {}
+        precip = sa.get("precip") or {}
+        lines = []
+        if precip.get("any_probability_percent") is not None:
+            lines.append(
+                f"Chance of rain: {round(precip['any_probability_percent'])}%")
+        amounts = []
+        for k, v in precip.items():
+            m = re.fullmatch(r"exceeding_(\d+)percentchance_total_mm", k)
+            if m and v:
+                amounts.append((int(m.group(1)), v))
+        for pct, v in sorted(amounts, reverse=True):
+            lines.append(f"{pct}% chance of at least {mm(v)} mm")
+        long_text = texts.get(date)
+        notes = "\n".join(filter(None, ["\n".join(lines), long_text]))
+        code = (sa.get("weather") or {}).get("icon_code")
+        icon = FTP_CODES.get(str(code)) if code is not None else None
+        days.append((date, sa.get("temp_max_cel"), sa.get("temp_min_cel"),
+                     icon, first_sentence(long_text), notes))
+    return days, f"{place['name']} (BOM API)", issued
 
 
 def from_ftp():
@@ -247,12 +309,12 @@ def build(days, source, issued=None):
 
 def main():
     days = None
-    if USE_APP_API:
+    if USE_NEW_API:
         try:
-            days, source, issued = from_app_api()
+            days, source, issued = from_new_api()
             assert days
         except Exception as e:
-            print(f"App API failed ({e!r}); using FTP", file=sys.stderr)
+            print(f"BOM API failed ({e!r}); using FTP", file=sys.stderr)
             days = None
     if not days:
         days, source, issued = from_ftp()
