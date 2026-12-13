@@ -119,8 +119,10 @@ def fetch_area_texts(place, tz, zone):
         {k: hier.get(k) for k in ("metropolitan", "precis_fcst")},
         ensure_ascii=False))
     metro = hier.get("metropolitan") or []
-    areas = sorted(metro, key=lambda m: not m.get("description", "")
-                   .endswith("Area"))
+    # Prefer the plain "Melbourne" area; skip warning-only areas.
+    areas = sorted(
+        (m for m in metro if "warning" not in m.get("description", "").lower()),
+        key=lambda m: m.get("description", "").lower() != FALLBACK_TOWN.lower())
     if hier.get("precis_fcst"):
         areas.append(hier["precis_fcst"])
     for area in areas:
