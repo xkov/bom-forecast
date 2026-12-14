@@ -302,10 +302,22 @@ def footer(notes, source, issued):
     return out
 
 
+def is_complete(day):
+    """A forecast day with both temperatures and an icon or some detail."""
+    _, tmax, tmin, icon, _, notes = day
+    return (tmax is not None and tmin is not None
+            and not (icon is None and not notes))
+
+
 def build(days, source, issued=None):
     today = dt.datetime.now(TZ).date()
     days = sorted({d[0]: d for d in days}.values())
-    days = [d for d in days if d[0] >= today][:DAYS_TO_SHOW]
+    days = [d for d in days if d[0] >= today]
+    # BOM adds the newest day (day 8) later than the rest, so early in the
+    # day it can arrive empty. Hide any future day that isn't complete yet;
+    # it appears automatically once BOM issues it.
+    days = [d for d in days if d[0] == today or is_complete(d)]
+    days = days[:DAYS_TO_SHOW]
     # Match the BOM app: once today's minimum has passed, BOM drops it,
     # so show tonight's low (the next day's minimum) instead.
     if len(days) > 1 and days[0][2] is None:
