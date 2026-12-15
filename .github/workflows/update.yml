@@ -1,51 +1,44 @@
 # =====================================================================
-# WHAT THIS FILE DOES
-# Builds the weather calendar file (forecast.ics) from BOM data and
-# saves it to this repository. GitHub Pages then publishes it, and the
-# iPhone calendar subscribes to it.
+# WHAT THIS DOES
+# Builds the weather calendar file (forecast.ics) from BOM data and saves
+# it to this repository. GitHub Pages publishes it and a calendar app
+# subscribes to it.
 #
-# WHAT STARTS IT (two independent triggers, so one can back up the other)
+# WHAT STARTS IT (two independent triggers; either one starts a run)
 #
 #  1. GitHub's own timer ("schedule" below): every 3 hours.
-#     - GitHub's timer is unreliable. It can be late or skip runs.
-#     - In the Actions tab these runs are labelled "schedule".
+#     - Can be late or skip runs.
+#     - Shown in the Actions tab as "schedule".
 #
 #  2. cron-job.org ("workflow_dispatch" below): every hour.
-#     - A job on cron-job.org (https://cron-job.org) sends GitHub this
-#       request, which starts the workflow:
-#         POST https://api.github.com/repos/<USERNAME>/<REPO>/actions/workflows/update.yml/dispatches
+#     - A job on cron-job.org sends this request to GitHub:
+#         POST https://api.github.com/repos/<OWNER>/<REPO>/actions/workflows/update.yml/dispatches
 #         Body: {"ref":"main"}
-#     - The request is authorised by a GitHub access token stored in that
-#       job's "Authorization" header (Bearer <token>).
+#         Header: Authorization: Bearer <access token>
 #     - THE TOKEN EXPIRES. When it does, these runs stop (error 401/403 in
-#       cron-job.org's history). Make a new token and update the header.
-#     - In the Actions tab these runs are labelled "Manually run by" your
-#       name. The "Run workflow" button there also uses this trigger.
+#       cron-job.org's history). Create a new token and update the header.
+#     - Shown in the Actions tab as "Manually run by <name>". The "Run
+#       workflow" button uses this same trigger.
 #
-# "No change" in a run's log is normal: BOM has nothing new since the
-# last run, so nothing is saved.
+# "No change" in a run's log is normal: BOM has nothing new, so nothing
+# is saved.
 #
-# DECIDING WHETHER cron-job.org IS STILL NEEDED
-# GitHub's timer never fired when this was first set up, which is why
-# cron-job.org was added. To test whether GitHub's timer now works:
-#   - Over a few days, look in the Actions tab for runs labelled
-#     "schedule". If they appear regularly with no long gaps, you can
-#     pause or delete the cron-job.org job (and delete its token).
-#   - If they don't appear, keep cron-job.org running.
-# Note: GitHub can switch off scheduled runs in a repository with no
-# activity for 60 days. If the forecast stops updating, check the
-# Actions tab for a banner offering to re-enable the workflow.
+# IS cron-job.org STILL NEEDED?
+# If runs labelled "schedule" appear regularly with no long gaps, the
+# cron-job.org job (and its token) can be removed. If not, keep it.
+# GitHub may disable scheduled runs after 60 days with no repository
+# activity; if updates stop, check the Actions tab for a banner offering
+# to re-enable the workflow.
 # =====================================================================
 name: Update BOM forecast
 on:
   schedule:
-    # Every 3 hours at 17 minutes past (off-peak minute; GitHub's busiest
-    # time is the top of the hour). Times are in UTC.
+    # Every 3 hours at 17 minutes past (UTC)
     - cron: "17 */3 * * *"
-  # Lets cron-job.org and the "Run workflow" button start this workflow.
+  # Allows cron-job.org and the "Run workflow" button to start a run
   workflow_dispatch:
 permissions:
-  contents: write   # lets the workflow save forecast.ics back to the repo
+  contents: write   # allows saving forecast.ics back to the repo
 jobs:
   update:
     runs-on: ubuntu-latest
@@ -54,9 +47,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      # Builds forecast.ics (prints "No change" if BOM has nothing new)
+      # Build forecast.ics
       - run: python build_ics.py
-      # Saves the file only when it has changed
+      # Save it only if it changed
       - name: Commit if changed
         run: |
           git config user.name "forecast-bot"
