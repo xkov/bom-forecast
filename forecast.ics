@@ -8,7 +8,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:bom-forecast-20261215@bentleigh-east
-DTSTAMP:20261215T060049Z
+DTSTAMP:20261215T070052Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:⛅ 13°/23° Partly cloudy
@@ -19,7 +19,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261216@bentleigh-east
-DTSTAMP:20261215T060049Z
+DTSTAMP:20261215T070052Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:☀️ 13°/28° Mostly sunny
@@ -31,11 +31,11 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261217@bentleigh-east
-DTSTAMP:20261215T060049Z
+DTSTAMP:20261215T070052Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:⛅ 18°/26° Mostly sunny
-DESCRIPTION:Chance of rain: 15%\n10% chance of at least 0.4 mm\nMostly sun
+DESCRIPTION:Chance of rain: 15%\n10% chance of at least 0.3 mm\nMostly sun
  ny. Slight chance of a shower. The chance of a thunderstorm in the mornin
  g and afternoon. Light winds becoming northwest to southwesterly 15 to 20
   km/h during the morning then tending southerly 20 to 30 km/h during the 
@@ -44,7 +44,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261218@bentleigh-east
-DTSTAMP:20261215T060049Z
+DTSTAMP:20261215T070052Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:⛅ 14°/21° Partly cloudy
@@ -54,7 +54,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261219@bentleigh-east
-DTSTAMP:20261215T060049Z
+DTSTAMP:20261215T070052Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:⛅ 13°/23° Partly cloudy
@@ -64,7 +64,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261220@bentleigh-east
-DTSTAMP:20261215T060049Z
+DTSTAMP:20261215T070052Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:⛅ 13°/27° Cloud clearing
@@ -75,23 +75,23 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261221@bentleigh-east
-DTSTAMP:20261215T060049Z
+DTSTAMP:20261215T070052Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:⛅ 16°/37° Sunny
-DESCRIPTION:Chance of rain: 9%\nSunny. Light winds becoming northwest to s
- outhwesterly 15 to 20 km/h during the day.\n\nData: Bentleigh East (BOM A
- PI)\nForecast updated: 4:08 pm AEDT
+DESCRIPTION:Chance of rain: 9%\n10% chance of at least 1.2 mm\nSunny. Ligh
+ t winds becoming northwest to southwesterly 15 to 20 km/h during the day.
+ \n\nData: Bentleigh East (BOM API)\nForecast updated: 4:08 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261222@bentleigh-east
-DTSTAMP:20261215T060049Z
+DTSTAMP:20261215T070052Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:🌡️ 23°/35°
-DESCRIPTION:25% chance of at least 4.3 mm\n\nData: Bentleigh East (BOM API
- )\nForecast updated: 4:08 pm AEDT
+DESCRIPTION:25% chance of at least 4.3 mm\n10% chance of at least 13.4 mm\
+ n\nData: Bentleigh East (BOM API)\nForecast updated: 4:08 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
