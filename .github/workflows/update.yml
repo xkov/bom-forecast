@@ -61,19 +61,28 @@ jobs:
           git config user.email "forecast-bot@users.noreply.github.com"
           git add forecast.ics
           git diff --cached --quiet || (git commit -m "Update forecast" && git push)
-      # Delete all but the newest KEEP runs of this workflow
+      # Delete all but the newest KEEP runs of this workflow, and of GitHub's
+      # built-in Pages deployment workflow. The log shows what was deleted.
       - name: Clean up old runs
         if: always()
         env:
           GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
           KEEP: 40
         run: |
-          gh api --paginate \
-            "repos/${{ github.repository }}/actions/workflows/update.yml/runs?per_page=100" \
-            --jq '.workflow_runs[] | "\(.id) \(.status)"' \
-            | tail -n +$((KEEP + 1)) \
-            | while read -r id status; do
-                if [ "$status" = "completed" ]; then
-                  gh api -X DELETE "repos/${{ github.repository }}/actions/runs/$id" --silent || true
-                fi
-              done
+          cleanup() {  # $1 = label, $2 = jq test that selects that workflow's runs
+            local deleted=0 failed=0 id status
+            while read -r id status; do
+              [ "$status" = "completed" ] || continue
+              if gh api -X DELETE "repos/$REPO/actions/runs/$id" --silent; then
+                deleted=$((deleted + 1))
+              else
+                failed=$((failed + 1))
+              fi
+            done < <(gh api --paginate "repos/$REPO/actions/runs?per_page=100" \
+                       --jq ".workflow_runs[] | select($2) | \"\(.id) \(.status)\"" \
+                     | tail -n +$((KEEP + 1)))
+            echo "$1: deleted $deleted, failed $failed"
+          }
+          cleanup "update.yml" '.path | endswith("update.yml")'
+          cleanup "pages-build-deployment" '.path | endswith("pages-build-deployment")'
