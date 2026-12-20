@@ -6,11 +6,7 @@
 #
 # WHAT STARTS IT (two independent triggers; either one starts a run)
 #
-#  1. GitHub's own timer ("schedule" below): every 3 hours.
-#     - Can be late or skip runs.
-#     - Shown in the Actions tab as "schedule".
-#
-#  2. cron-job.org ("workflow_dispatch" below): every hour.
+#  1. MAIN: cron-job.org ("workflow_dispatch" below), every hour on the hour.
 #     - A job on cron-job.org sends this request to GitHub:
 #         POST https://api.github.com/repos/<OWNER>/<REPO>/actions/workflows/update.yml/dispatches
 #         Body: {"ref":"main"}
@@ -20,19 +16,21 @@
 #     - Shown in the Actions tab as "Manually run by <name>". The "Run
 #       workflow" button uses this same trigger.
 #
+#  2. BACKUP: GitHub's own timer ("schedule" below), every 3 hours.
+#     - Unreliable: runs are often late (by hours) or skipped, so it
+#       cannot be relied on alone. It is kept as a fallback in case the
+#       cron-job.org runs stop (for example, an expired token).
+#     - Shown in the Actions tab as "schedule".
+#     - GitHub may disable scheduled runs after 60 days with no repository
+#       activity; the Actions tab then shows a banner offering to re-enable.
+#
 # "No change" in a run's log is normal: BOM has nothing new, so nothing
 # is saved.
 #
 # RUN HISTORY CLEAN-UP
-# The last step deletes old runs so only the newest 40 are kept in the
-# Actions list (change KEEP below to adjust). Deleted runs are gone for good.
-#
-# IS cron-job.org STILL NEEDED?
-# If runs labelled "schedule" appear regularly with no long gaps, the
-# cron-job.org job (and its token) can be removed. If not, keep it.
-# GitHub may disable scheduled runs after 60 days with no repository
-# activity; if updates stop, check the Actions tab for a banner offering
-# to re-enable the workflow.
+# The last step keeps only the newest 40 runs of this workflow and of
+# GitHub's Pages deployment workflow (change KEEP below to adjust).
+# Deleted runs are gone for good. The log shows how many were deleted.
 # =====================================================================
 name: Update BOM forecast
 on:
