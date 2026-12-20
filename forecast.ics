@@ -8,31 +8,30 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:bom-forecast-20261221@bentleigh-east
-DTSTAMP:20261220T130052Z
+DTSTAMP:20261220T140101Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:⛅ 16°/36° The chance of fog in the early morning
 DESCRIPTION:Chance of rain: 7%\nThe chance of fog in the early morning. Mo
  stly sunny day. Light winds becoming north to northwesterly 15 to 20 km/h
   in the middle of the day then becoming light in the early afternoon.\n\n
- Data: Bentleigh East (BOM API)\nForecast updated: Sun 20 Dec\, 11:10 pm A
- EDT
+ Data: Bentleigh East (BOM API)\nForecast updated: 12:57 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261222@bentleigh-east
-DTSTAMP:20261220T130052Z
+DTSTAMP:20261220T140101Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:☀️ 26°/40° Sunny
 DESCRIPTION:Chance of rain: 10%\n10% chance of at least 0.2 mm\nSunny. Win
  ds northerly 25 to 35 km/h.\n\nData: Bentleigh East (BOM API)\nForecast u
- pdated: Sun 20 Dec\, 11:10 pm AEDT
+ pdated: 12:57 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261223@bentleigh-east
-DTSTAMP:20261220T130052Z
+DTSTAMP:20261220T140101Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:🌧️ 18°/24° Cloudy
@@ -41,12 +40,12 @@ DESCRIPTION:Chance of rain: 97%\n75% chance of at least 10 mm\n50% chance
   47.9 mm\nCloudy. Very high chance of showers. The chance of a thundersto
  rm in the morning and afternoon. Winds north to northwesterly 15 to 25 km
  /h shifting southwesterly 25 to 35 km/h during the afternoon.\n\nData: Be
- ntleigh East (BOM API)\nForecast updated: Sun 20 Dec\, 11:10 pm AEDT
+ ntleigh East (BOM API)\nForecast updated: 12:57 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261224@bentleigh-east
-DTSTAMP:20261220T130052Z
+DTSTAMP:20261220T140101Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:🌧️ 13°/20° Cloudy
@@ -54,43 +53,43 @@ DESCRIPTION:Chance of rain: 70%\n50% chance of at least 1 mm\n25% chance o
  f at least 4.3 mm\n10% chance of at least 12.4 mm\nCloudy. High chance of
   showers\, most likely in the morning and afternoon. Winds southwesterly 
  20 to 30 km/h turning southerly during the morning.\n\nData: Bentleigh Ea
- st (BOM API)\nForecast updated: Sun 20 Dec\, 11:10 pm AEDT
+ st (BOM API)\nForecast updated: 12:57 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261225@bentleigh-east
-DTSTAMP:20261220T130052Z
+DTSTAMP:20261220T140101Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:⛅ 14°/23° Partly cloudy
 DESCRIPTION:Chance of rain: 12%\n10% chance of at least 0.3 mm\nPartly clo
  udy. Winds southerly 15 to 25 km/h.\n\nData: Bentleigh East (BOM API)\nFo
- recast updated: Sun 20 Dec\, 11:10 pm AEDT
+ recast updated: 12:57 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261226@bentleigh-east
-DTSTAMP:20261220T130052Z
+DTSTAMP:20261220T140101Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:⛅ 14°/29° Mostly sunny
 DESCRIPTION:Chance of rain: 17%\n10% chance of at least 1.8 mm\nMostly sun
  ny. Slight chance of a shower. Winds southeast to southwesterly 15 to 20 
  km/h tending east to southeasterly during the morning.\n\nData: Bentleigh
-  East (BOM API)\nForecast updated: Sun 20 Dec\, 11:10 pm AEDT
+  East (BOM API)\nForecast updated: 12:57 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261227@bentleigh-east
-DTSTAMP:20261220T130052Z
+DTSTAMP:20261220T140101Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:⛅ 16°/32° Partly cloudy
 DESCRIPTION:Chance of rain: 25%\n25% chance of at least 0.2 mm\n10% chance
   of at least 7.8 mm\nPartly cloudy. Slight chance of a shower. Winds nort
  hwest to northeasterly 15 to 20 km/h tending southeast to southwesterly d
- uring the day.\n\nData: Bentleigh East (BOM API)\nForecast updated: Sun 2
- 0 Dec\, 11:10 pm AEDT
+ uring the day.\n\nData: Bentleigh East (BOM API)\nForecast updated: 12:57
+  am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
