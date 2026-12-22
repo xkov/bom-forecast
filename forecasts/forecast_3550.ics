@@ -1,0 +1,84 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//bom-forecast//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:BOM Forecast Bendigo
+X-WR-TIMEZONE:Australia/Melbourne
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:bom-forecast-20261222@bendigo
+DTSTAMP:20261222T014434Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:🌧️ 24°/39°
+DESCRIPTION:Chance of rain: 36%\n25% chance of at least 0.5 mm\n10% chance
+  of at least 1.9 mm\n\nData: Bendigo (BOM API)\nForecast updated: 11:38 a
+ m AEDT
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bom-forecast-20261223@bendigo
+DTSTAMP:20261222T014434Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:🌧️ 15°/22°
+DESCRIPTION:Chance of rain: 96%\n75% chance of at least 11.2 mm\n50% chanc
+ e of at least 19.4 mm\n25% chance of at least 29.6 mm\n10% chance of at l
+ east 42.9 mm\n\nData: Bendigo (BOM API)\nForecast updated: 11:38 am AEDT
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bom-forecast-20261224@bendigo
+DTSTAMP:20261222T014434Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:☁️ 9°/20°
+DESCRIPTION:Chance of rain: 20%\n10% chance of at least 0.6 mm\n\nData: Be
+ ndigo (BOM API)\nForecast updated: 11:38 am AEDT
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bom-forecast-20261225@bendigo
+DTSTAMP:20261222T014434Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:⛅ 9°/25°
+DESCRIPTION:Chance of rain: 24%\n25% chance of at least 0.1 mm\n10% chance
+  of at least 1.6 mm\n\nData: Bendigo (BOM API)\nForecast updated: 11:38 a
+ m AEDT
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bom-forecast-20261226@bendigo
+DTSTAMP:20261222T014434Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:🌧️ 12°/25°
+DESCRIPTION:Chance of rain: 54%\n50% chance of at least 0.4 mm\n25% chance
+  of at least 4.5 mm\n10% chance of at least 13.3 mm\n\nData: Bendigo (BOM
+  API)\nForecast updated: 11:38 am AEDT
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bom-forecast-20261227@bendigo
+DTSTAMP:20261222T014434Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:☁️ 13°/28°
+DESCRIPTION:Chance of rain: 26%\n25% chance of at least 0.2 mm\n10% chance
+  of at least 2 mm\n\nData: Bendigo (BOM API)\nForecast updated: 11:38 am 
+ AEDT
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bom-forecast-20261228@bendigo
+DTSTAMP:20261222T014434Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:☀️ 14°/33°
+DESCRIPTION:Chance of rain: 2%\n\nData: Bendigo (BOM API)\nForecast update
+ d: 11:38 am AEDT
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
