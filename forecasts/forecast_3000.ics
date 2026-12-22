@@ -8,7 +8,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:bom-forecast-20261223@melbourne
-DTSTAMP:20261222T210055Z
+DTSTAMP:20261222T220058Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:🌧️ 18°/22° Rain. Morning cool change. Becoming windy
@@ -17,12 +17,12 @@ DESCRIPTION:Chance of rain: 97%\n75% chance of at least 7 mm\n50% chance o
  t 60.5 mm\nCloudy. Very high chance of rain. The chance of a thunderstorm
   this morning. Warm north to northwesterly winds 15 to 25 km/h shifting c
  ooler southwesterly 30 to 45 km/h in the morning.\n\nData: Melbourne (BOM
-  API)\nForecast updated: 7:43 am AEDT
+  API)\nForecast updated: 8:00 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261224@melbourne
-DTSTAMP:20261222T210055Z
+DTSTAMP:20261222T220058Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:🌧️ 13°/18° Shower or two. Wind easing
@@ -31,23 +31,23 @@ DESCRIPTION:Chance of rain: 74%\n75% chance of at least 0.1 mm\n50% chance
  4.8 mm\nCloudy. High chance of showers\, most likely in the morning and e
  arly afternoon. Winds southwesterly 25 to 35 km/h turning southerly 30 to
   45 km/h during the morning then decreasing to 20 to 30 km/h in the late 
- evening.\n\nData: Melbourne (BOM API)\nForecast updated: 7:43 am AEDT
+ evening.\n\nData: Melbourne (BOM API)\nForecast updated: 8:00 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261225@melbourne
-DTSTAMP:20261222T210055Z
+DTSTAMP:20261222T220058Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:⛅ 14°/22° Partly cloudy
 DESCRIPTION:Chance of rain: 13%\n10% chance of at least 0.3 mm\nPartly clo
  udy. Slight chance of a shower. Winds southerly 20 to 30 km/h.\n\nData: M
- elbourne (BOM API)\nForecast updated: 7:43 am AEDT
+ elbourne (BOM API)\nForecast updated: 8:00 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261226@melbourne
-DTSTAMP:20261222T210055Z
+DTSTAMP:20261222T220058Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:🌧️ 15°/22° Shower or two
@@ -56,42 +56,42 @@ DESCRIPTION:Chance of rain: 72%\n50% chance of at least 1.8 mm\n25% chance
  of showers\, most likely in the morning and afternoon. The chance of a th
  understorm in the afternoon and evening. Winds south to southeasterly 20 
  to 30 km/h tending south to southwesterly 15 to 20 km/h during the evenin
- g.\n\nData: Melbourne (BOM API)\nForecast updated: 7:43 am AEDT
+ g.\n\nData: Melbourne (BOM API)\nForecast updated: 8:00 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261227@melbourne
-DTSTAMP:20261222T210055Z
+DTSTAMP:20261222T220058Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:🌧️ 16°/23° Possible shower
 DESCRIPTION:Chance of rain: 40%\n25% chance of at least 1 mm\n10% chance o
  f at least 4.2 mm\nCloudy. Medium chance of showers. Winds west to southw
  esterly 15 to 20 km/h tending south to southwesterly during the day.\n\nD
- ata: Melbourne (BOM API)\nForecast updated: 7:43 am AEDT
+ ata: Melbourne (BOM API)\nForecast updated: 8:00 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261228@melbourne
-DTSTAMP:20261222T210055Z
+DTSTAMP:20261222T220058Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:⛅ 15°/29° Cloud clearing
 DESCRIPTION:Chance of rain: 6%\nMostly sunny. Light winds becoming souther
  ly 15 to 20 km/h during the day.\n\nData: Melbourne (BOM API)\nForecast u
- pdated: 7:43 am AEDT
+ pdated: 8:00 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261229@melbourne
-DTSTAMP:20261222T210055Z
+DTSTAMP:20261222T220058Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:⛅ 18°/36° Sunny
 DESCRIPTION:Chance of rain: 22%\n10% chance of at least 1.4 mm\nSunny day.
   Slight chance of a shower later in the day. Winds northwest to northeast
  erly 15 to 25 km/h tending west to southwesterly during the day.\n\nData:
-  Melbourne (BOM API)\nForecast updated: 7:43 am AEDT
+  Melbourne (BOM API)\nForecast updated: 8:00 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
