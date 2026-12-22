@@ -140,6 +140,8 @@ def fetch_area_texts(place, tz, zone):
     if hier.get("precis_fcst"):
         areas.append(hier["precis_fcst"])
     for area in areas:
+        if not area.get("aac"):  # some places have a blank area code
+            continue
         q = urllib.parse.urlencode({"aac": area["aac"], "timezone": tz})
         resp = try_get(f"{API}/forecasts/texts?{q}")
         if not resp:
