@@ -1,25 +1,35 @@
 #!/usr/bin/env python3
-"""Builds forecast.ics (7-day BOM forecast, one all-day event per day).
+"""Builds 7-day BOM forecast calendars, one all-day event per day.
+
+Writes forecasts/forecast_<postcode>.ics for each entry in LOCATIONS, plus
+forecast.ics (a copy for existing subscribers to LEGACY_POSTCODE).
 
 Source 1: BOM's newer place/grid JSON API (suburb-level, undocumented).
 Source 2: BOM anonymous FTP précis XML for Melbourne (official, fallback).
 """
 import datetime as dt
 import json
+import os
 import re
 import sys
 import urllib.parse
 import urllib.request
 from zoneinfo import ZoneInfo
 
-SUBURB = "Bentleigh East"
-STATE = "VIC"
-FALLBACK_TOWN = "Melbourne"
+# ---- locations: one line each (suburb, state, postcode, fallback town) -----
+# VIC only for now.
+LOCATIONS = [
+    ("Bentleigh East", "VIC", "3165", "Melbourne"),
+]
+OUT_DIR = "forecasts"
+OUT = "forecast.ics"      # old address, kept so subscriptions don't break
+LEGACY_POSTCODE = "3165"  # the location that is also written to OUT
+SUBURB = STATE = FALLBACK_TOWN = None  # set for each location by main()
+
 TZ = ZoneInfo("Australia/Melbourne")
 # Try BOM's suburb-level API first; on any failure use the Melbourne FTP feed.
 # Set to False to skip the suburb API and always use the FTP feed.
 USE_NEW_API = True
-OUT = "forecast.ics"
 DAYS_TO_SHOW = 8  # today + 7 days ahead, as the BOM app shows
 API = "https://api.bom.gov.au/apikey/v1"
 # Browser-style headers: BOM's site tends to refuse obvious scripts.
@@ -244,7 +254,7 @@ def from_ftp():
                              float(tmin) if tmin else None, icon,
                              texts.get("precis"), notes))
             return days, f"{FALLBACK_TOWN} (BOM FTP précis)", issued
-    raise RuntimeError("Melbourne not found in IDV10450.xml")
+    raise RuntimeError(f"{FALLBACK_TOWN} not found in IDV10450.xml")
 
 
 def parse_time(text):
@@ -309,7 +319,7 @@ def is_complete(day):
             and not (icon is None and not notes))
 
 
-def build(days, source, issued=None):
+def build(days, source, issued=None, calname="BOM Forecast"):
     today = dt.datetime.now(TZ).date()
     days = sorted({d[0]: d for d in days}.values())
     days = [d for d in days if d[0] >= today]
@@ -324,9 +334,10 @@ def build(days, source, issued=None):
         d = days[0]
         days[0] = (d[0], d[1], days[1][2], d[3], d[4], d[5])
     stamp = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+    slug = SUBURB.lower().replace(" ", "-")
     lines = ["BEGIN:VCALENDAR", "VERSION:2.0",
              "PRODID:-//bom-forecast//EN", "CALSCALE:GREGORIAN",
-             "X-WR-CALNAME:BOM Forecast", f"X-WR-TIMEZONE:{TZ.key}",
+             f"X-WR-CALNAME:{calname}", f"X-WR-TIMEZONE:{TZ.key}",
              "REFRESH-INTERVAL;VALUE=DURATION:PT1H",
              "X-PUBLISHED-TTL:PT1H"]
     for date, tmax, tmin, icon, text, notes in days:
@@ -335,7 +346,7 @@ def build(days, source, issued=None):
         title = f"{EMOJI.get(icon, FALLBACK_EMOJI)} {temps} {text}".rstrip()
         nxt = date + dt.timedelta(days=1)
         lines += ["BEGIN:VEVENT",
-                  f"UID:bom-forecast-{date:%Y%m%d}@bentleigh-east",
+                  f"UID:bom-forecast-{date:%Y%m%d}@{slug}",
                   f"DTSTAMP:{stamp}",
                   f"DTSTART;VALUE=DATE:{date:%Y%m%d}",
                   f"DTEND;VALUE=DATE:{nxt:%Y%m%d}",
@@ -346,7 +357,23 @@ def build(days, source, issued=None):
     return "\r\n".join(fold(l) for l in lines) + "\r\n"
 
 
-def main():
+def write_if_changed(path, ics, source):
+    """Keep the file stable if only the timestamp would change."""
+    strip = lambda s: "\n".join(l for l in s.splitlines()
+                                if not l.startswith("DTSTAMP"))
+    try:
+        with open(path, encoding="utf-8") as f:
+            if strip(f.read()) == strip(ics):
+                print(f"No change: {path}")
+                return
+    except FileNotFoundError:
+        pass
+    with open(path, "w", encoding="utf-8", newline="") as f:
+        f.write(ics)
+    print(f"Wrote {path} from {source}")
+
+
+def build_location(postcode):
     days = None
     if USE_NEW_API:
         try:
@@ -357,18 +384,26 @@ def main():
             days = None
     if not days:
         days, source, issued = from_ftp()
-    ics = build(days, source, issued)
-    # keep file stable if only the timestamp would change
-    try:
-        old = open(OUT, encoding="utf-8").read()
-        strip = lambda s: "\n".join(l for l in s.splitlines()
-                                    if not l.startswith("DTSTAMP"))
-        if strip(old) == strip(ics):
-            print("No change"); return
-    except FileNotFoundError:
-        pass
-    open(OUT, "w", encoding="utf-8", newline="").write(ics)
-    print(f"Wrote {OUT} from {source}")
+    legacy = postcode == LEGACY_POSTCODE
+    calname = "BOM Forecast" if legacy else f"BOM Forecast {SUBURB}"
+    ics = build(days, source, issued, calname)
+    write_if_changed(f"{OUT_DIR}/forecast_{postcode}.ics", ics, source)
+    if legacy:
+        write_if_changed(OUT, ics, source)
+
+
+def main():
+    global SUBURB, STATE, FALLBACK_TOWN
+    os.makedirs(OUT_DIR, exist_ok=True)
+    failed = []
+    for SUBURB, STATE, postcode, FALLBACK_TOWN in LOCATIONS:
+        try:
+            build_location(postcode)
+        except Exception as e:  # one bad location mustn't stop the others
+            print(f"{SUBURB} failed: {e!r}", file=sys.stderr)
+            failed.append(SUBURB)
+    if failed:
+        sys.exit("Failed: " + ", ".join(failed))
 
 
 if __name__ == "__main__":
