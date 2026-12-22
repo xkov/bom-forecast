@@ -3,8 +3,6 @@
 # Builds the weather calendar files from BOM data and saves them to this
 # repository:
 #   forecasts/forecast_<postcode>.ics   one per location in build_ics.py
-#   forecast.ics                        copy of the 3165 file, kept so
-#                                       existing subscriptions keep working
 # GitHub Pages publishes them and calendar apps subscribe to them.
 #
 # WHAT STARTS IT (two independent triggers; either one starts a run)
@@ -62,7 +60,7 @@ jobs:
         run: |
           git config user.name "forecast-bot"
           git config user.email "forecast-bot@users.noreply.github.com"
-          git add forecast.ics forecasts/
+          git add forecasts/
           git diff --cached --quiet || (git commit -m "Update forecast" && git push)
       # Delete all but the newest KEEP runs of this workflow, and of GitHub's
       # built-in Pages deployment workflow. The log shows what was deleted.
