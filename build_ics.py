@@ -155,6 +155,9 @@ def fetch_area_texts(place, tz, zone):
         if out:
             print("TEXT AREA:", area)
             return out
+        # DEBUG: the area answered, but not in the field read above
+        print("NO TEXT FOUND:", area, json.dumps(
+            (resp.get("fcst") or resp), ensure_ascii=False)[:3000])
     return {}
 
 
