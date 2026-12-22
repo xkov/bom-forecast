@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """Builds 7-day BOM forecast calendars, one all-day event per day.
 
-Writes forecasts/forecast_<postcode>.ics for each entry in LOCATIONS, plus
-forecast.ics (a copy for existing subscribers to LEGACY_POSTCODE).
+Writes forecasts/forecast_<postcode>.ics for each entry in LOCATIONS.
 
 Source 1: BOM's newer place/grid JSON API (suburb-level, undocumented).
-Source 2: BOM anonymous FTP précis XML for Melbourne (official, fallback).
+Source 2: BOM anonymous FTP précis XML for Melbourne (official, fallback for
+locations that have a fallback town).
 """
 import datetime as dt
 import json
@@ -17,13 +17,16 @@ import urllib.request
 from zoneinfo import ZoneInfo
 
 # ---- locations: one line each (suburb, state, postcode, fallback town) -----
-# VIC only for now.
+# VIC only for now. The fallback town is used if the suburb API fails. Use
+# None where Melbourne's forecast would be wrong: the old file is then kept.
 LOCATIONS = [
     ("Bentleigh East", "VIC", "3165", "Melbourne"),
+    ("Brunswick", "VIC", "3056", "Melbourne"),
+    ("Bendigo", "VIC", "3550", None),
+    ("Anglesea", "VIC", "3230", None),
+    ("Melbourne", "VIC", "3000", "Melbourne"),
 ]
 OUT_DIR = "forecasts"
-OUT = "forecast.ics"      # old address, kept so subscriptions don't break
-LEGACY_POSTCODE = "3165"  # the location that is also written to OUT
 SUBURB = STATE = FALLBACK_TOWN = None  # set for each location by main()
 
 TZ = ZoneInfo("Australia/Melbourne")
@@ -133,7 +136,7 @@ def fetch_area_texts(place, tz, zone):
     # Prefer the plain "Melbourne" area; skip warning-only areas.
     areas = sorted(
         (m for m in metro if "warning" not in m.get("description", "").lower()),
-        key=lambda m: m.get("description", "").lower() != FALLBACK_TOWN.lower())
+        key=lambda m: m.get("description", "").lower() != "melbourne")
     if hier.get("precis_fcst"):
         areas.append(hier["precis_fcst"])
     for area in areas:
@@ -319,7 +322,7 @@ def is_complete(day):
             and not (icon is None and not notes))
 
 
-def build(days, source, issued=None, calname="BOM Forecast"):
+def build(days, source, issued, calname):
     today = dt.datetime.now(TZ).date()
     days = sorted({d[0]: d for d in days}.values())
     days = [d for d in days if d[0] >= today]
@@ -383,13 +386,11 @@ def build_location(postcode):
             print(f"BOM API failed ({e!r}); using FTP", file=sys.stderr)
             days = None
     if not days:
+        if FALLBACK_TOWN is None:
+            raise RuntimeError("no forecast from BOM API and no fallback")
         days, source, issued = from_ftp()
-    legacy = postcode == LEGACY_POSTCODE
-    calname = "BOM Forecast" if legacy else f"BOM Forecast {SUBURB}"
-    ics = build(days, source, issued, calname)
+    ics = build(days, source, issued, f"BOM Forecast {SUBURB}")
     write_if_changed(f"{OUT_DIR}/forecast_{postcode}.ics", ics, source)
-    if legacy:
-        write_if_changed(OUT, ics, source)
 
 
 def main():
