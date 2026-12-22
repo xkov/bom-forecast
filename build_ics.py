@@ -114,8 +114,22 @@ def try_get(url):
         return None
 
 
+def daily_texts(aac, tz, zone, *keys):
+    """{local date: text} for one area, from the first of `keys` present."""
+    q = urllib.parse.urlencode({"aac": aac, "timezone": tz})
+    resp = try_get(f"{API}/forecasts/texts?{q}")
+    out = {}
+    for d in ((resp or {}).get("fcst") or {}).get("daily", []):
+        sa = ((d.get("atm") or {}).get("surf_air") or {})
+        w = sa.get("weather") or {}
+        t = next((w[k] for k in keys if w.get(k)), None)
+        if t and d.get("date_utc"):
+            out[local_date(d["date_utc"], zone)] = t
+    return out
+
+
 def fetch_area_texts(place, tz, zone):
-    """Longer 'Melbourne area' style text per local date (best effort)."""
+    """(long text, short précis) per local date (best effort)."""
     pid = place["id"]
     base = f"{API}/locations/places/details/place/{pid}"
     extra = urllib.parse.urlencode({
@@ -133,32 +147,29 @@ def fetch_area_texts(place, tz, zone):
         {k: hier.get(k) for k in ("metropolitan", "precis_fcst")},
         ensure_ascii=False))
     metro = hier.get("metropolitan") or []
+    # The short précis comes from the local précis area (e.g. Moorabbin).
+    local = hier.get("precis_fcst") or {}
+    precis = {}
+    if local.get("aac"):
+        precis = daily_texts(local["aac"], tz, zone, "precis_text")
+        print("PRECIS AREA:", local, f"({len(precis)} days)")
     # Prefer the plain "Melbourne" area; skip warning-only areas.
     areas = sorted(
         (m for m in metro if "warning" not in m.get("description", "").lower()),
         key=lambda m: m.get("description", "").lower() != "melbourne")
-    if hier.get("precis_fcst"):
-        areas.append(hier["precis_fcst"])
+    if local:
+        areas.append(local)
     for area in areas:
         if not area.get("aac"):  # some places have a blank area code
             continue
-        q = urllib.parse.urlencode({"aac": area["aac"], "timezone": tz})
-        resp = try_get(f"{API}/forecasts/texts?{q}")
-        if not resp:
-            continue
-        out = {}
-        for d in (resp.get("fcst") or {}).get("daily", []):
-            sa = ((d.get("atm") or {}).get("surf_air") or {})
-            w = sa.get("weather") or {}
-            # Melbourne areas use metropolitan_text; regional towns use
-            # locality_text.
-            t = w.get("metropolitan_text") or w.get("locality_text")
-            if t and d.get("date_utc"):
-                out[local_date(d["date_utc"], zone)] = t
+        # Melbourne areas use metropolitan_text; regional towns use
+        # locality_text.
+        out = daily_texts(area["aac"], tz, zone,
+                          "metropolitan_text", "locality_text")
         if out:
             print("TEXT AREA:", area)
-            return out
-    return {}
+            return out, precis
+    return {}, precis
 
 
 def from_new_api():
@@ -187,10 +198,10 @@ def from_new_api():
     print("RAW BOM DAY 1:", json.dumps(daily[:1], ensure_ascii=False))
 
     try:
-        texts = fetch_area_texts(place, tz, zone)
+        texts, precis = fetch_area_texts(place, tz, zone)
     except Exception as e:  # long text is a bonus; don't fail the build
         print(f"Area text unavailable ({e!r})", file=sys.stderr)
-        texts = {}
+        texts, precis = {}, {}
 
     days = []
     for d in daily:
@@ -213,7 +224,7 @@ def from_new_api():
         code = (sa.get("weather") or {}).get("icon_code")
         icon = FTP_CODES.get(str(code)) if code is not None else None
         days.append((date, sa.get("temp_max_cel"), sa.get("temp_min_cel"),
-                     icon, first_sentence(long_text), notes))
+                     icon, precis.get(date) or first_sentence(long_text), notes))
     return days, f"{place['name']} (BOM API)", issued
 
 
