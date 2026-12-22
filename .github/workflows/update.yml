@@ -1,8 +1,11 @@
 # =====================================================================
 # WHAT THIS DOES
-# Builds the weather calendar file (forecast.ics) from BOM data and saves
-# it to this repository. GitHub Pages publishes it and a calendar app
-# subscribes to it.
+# Builds the weather calendar files from BOM data and saves them to this
+# repository:
+#   forecasts/forecast_<postcode>.ics   one per location in build_ics.py
+#   forecast.ics                        copy of the 3165 file, kept so
+#                                       existing subscriptions keep working
+# GitHub Pages publishes them and calendar apps subscribe to them.
 #
 # WHAT STARTS IT (two independent triggers; either one starts a run)
 #
@@ -40,7 +43,7 @@ on:
   # Allows cron-job.org and the "Run workflow" button to start a run
   workflow_dispatch:
 permissions:
-  contents: write   # allows saving forecast.ics back to the repo
+  contents: write   # allows saving the .ics files back to the repo
   actions: write    # allows deleting old runs
 jobs:
   update:
@@ -50,14 +53,16 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      # Build forecast.ics
+      # Build the .ics files
       - run: python build_ics.py
-      # Save it only if it changed
+      # Save them only if they changed. Runs even if one location failed,
+      # so the successful ones are still saved.
       - name: Commit if changed
+        if: ${{ !cancelled() }}
         run: |
           git config user.name "forecast-bot"
           git config user.email "forecast-bot@users.noreply.github.com"
-          git add forecast.ics
+          git add forecast.ics forecasts/
           git diff --cached --quiet || (git commit -m "Update forecast" && git push)
       # Delete all but the newest KEEP runs of this workflow, and of GitHub's
       # built-in Pages deployment workflow. The log shows what was deleted.
