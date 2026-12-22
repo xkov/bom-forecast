@@ -8,90 +8,90 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:bom-forecast-20261222@anglesea
-DTSTAMP:20261222T030058Z
+DTSTAMP:20261222T034408Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:☀️ 23°/40° Partly cloudy
 DESCRIPTION:Chance of rain: 26%\n25% chance of at least 0.2 mm\n10% chance
   of at least 1.4 mm\nPartly cloudy. Slight chance of a shower at night. W
  inds northerly 25 to 40 km/h turning west to northwesterly 15 to 25 km/h 
- in the late evening.\n\nData: Anglesea (BOM API)\nForecast updated: 2:00 
+ in the late evening.\n\nData: Anglesea (BOM API)\nForecast updated: 2:16 
  pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261223@anglesea
-DTSTAMP:20261222T030058Z
+DTSTAMP:20261222T034408Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
-SUMMARY:🌧️ 15°/21° Cloudy
+SUMMARY:🌧️ 15°/21° Rain easing. Becoming windy
 DESCRIPTION:Chance of rain: 97%\n75% chance of at least 11.5 mm\n50% chanc
  e of at least 19.2 mm\n25% chance of at least 28.9 mm\n10% chance of at l
  east 41.2 mm\nCloudy. Very high chance of rain\, most likely in the morni
  ng. The chance of a thunderstorm in the morning. Winds west to northweste
  rly 15 to 25 km/h turning southwesterly 30 to 45 km/h in the late morning
- .\n\nData: Anglesea (BOM API)\nForecast updated: 2:00 pm AEDT
+ .\n\nData: Anglesea (BOM API)\nForecast updated: 2:16 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261224@anglesea
-DTSTAMP:20261222T030058Z
+DTSTAMP:20261222T034408Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
-SUMMARY:🌧️ 12°/19° Cloudy
+SUMMARY:🌧️ 12°/19° Shower or two
 DESCRIPTION:Chance of rain: 55%\n50% chance of at least 0.3 mm\n25% chance
   of at least 1.2 mm\n10% chance of at least 3.3 mm\nCloudy. Medium chance
   of showers\, most likely in the morning. Winds southwesterly 25 to 35 km
  /h tending southerly during the day.\n\nData: Anglesea (BOM API)\nForecas
- t updated: 2:00 pm AEDT
+ t updated: 2:16 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261225@anglesea
-DTSTAMP:20261222T030058Z
+DTSTAMP:20261222T034408Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:☁️ 13°/21° Partly cloudy
 DESCRIPTION:Chance of rain: 22%\n10% chance of at least 0.9 mm\nPartly clo
  udy. Slight chance of a shower\, most likely in the evening. Winds southe
  rly 20 to 30 km/h turning southeasterly during the afternoon.\n\nData: An
- glesea (BOM API)\nForecast updated: 2:00 pm AEDT
+ glesea (BOM API)\nForecast updated: 2:16 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261226@anglesea
-DTSTAMP:20261222T030058Z
+DTSTAMP:20261222T034408Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-SUMMARY:🌧️ 14°/21° Cloudy
+SUMMARY:🌧️ 14°/21° Shower or two
 DESCRIPTION:Chance of rain: 75%\n75% chance of at least 0.2 mm\n50% chance
   of at least 2.6 mm\n25% chance of at least 9.5 mm\n10% chance of at leas
  t 22.1 mm\nCloudy. High chance of showers. Winds south to southeasterly 2
  0 to 30 km/h tending south to southwesterly 15 to 25 km/h later in the da
- y.\n\nData: Anglesea (BOM API)\nForecast updated: 2:00 pm AEDT
+ y.\n\nData: Anglesea (BOM API)\nForecast updated: 2:16 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261227@anglesea
-DTSTAMP:20261222T030058Z
+DTSTAMP:20261222T034408Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:☁️ 14°/24° Cloudy
 DESCRIPTION:Chance of rain: 34%\n25% chance of at least 0.5 mm\n10% chance
   of at least 3.2 mm\nCloudy. Medium chance of showers. Winds west to sout
  hwesterly 15 to 20 km/h turning southerly 15 to 25 km/h during the day.\n
- \nData: Anglesea (BOM API)\nForecast updated: 2:00 pm AEDT
+ \nData: Anglesea (BOM API)\nForecast updated: 2:16 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261228@anglesea
-DTSTAMP:20261222T030058Z
+DTSTAMP:20261222T034408Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
-SUMMARY:⛅ 14°/23° Cloud clearing
+SUMMARY:⛅ 14°/23° Mostly sunny
 DESCRIPTION:Chance of rain: 7%\nCloud clearing. Light winds becoming south
  easterly 15 to 20 km/h during the day.\n\nData: Anglesea (BOM API)\nForec
- ast updated: 2:00 pm AEDT
+ ast updated: 2:16 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
