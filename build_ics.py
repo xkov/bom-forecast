@@ -149,15 +149,15 @@ def fetch_area_texts(place, tz, zone):
         out = {}
         for d in (resp.get("fcst") or {}).get("daily", []):
             sa = ((d.get("atm") or {}).get("surf_air") or {})
-            t = (sa.get("weather") or {}).get("metropolitan_text")
+            w = sa.get("weather") or {}
+            # Melbourne areas use metropolitan_text; regional towns use
+            # locality_text.
+            t = w.get("metropolitan_text") or w.get("locality_text")
             if t and d.get("date_utc"):
                 out[local_date(d["date_utc"], zone)] = t
         if out:
             print("TEXT AREA:", area)
             return out
-        # DEBUG: the area answered, but not in the field read above
-        print("NO TEXT FOUND:", area, json.dumps(
-            (resp.get("fcst") or resp), ensure_ascii=False)[:3000])
     return {}
 
 
