@@ -8,7 +8,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:bom-forecast-20261223@bendigo
-DTSTAMP:20261223T070059Z
+DTSTAMP:20261223T110059Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:☁️ 9°/20° Partly cloudy
@@ -16,35 +16,35 @@ DESCRIPTION:Chance of rain: 96%\n75% chance of at least 4.7 mm\n50% chance
   of at least 12.2 mm\n25% chance of at least 24.9 mm\n10% chance of at le
  ast 41.7 mm\nPartly cloudy. Slight chance of a shower\, becoming less lik
  ely later this evening. Winds southwesterly 25 to 40 km/h.\n\nData: Bendi
- go (BOM API)\nForecast updated: 5:22 pm AEDT
+ go (BOM API)\nForecast updated: 9:58 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261224@bendigo
-DTSTAMP:20261223T070059Z
+DTSTAMP:20261223T110059Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:☁️ 9°/20° Cloudy
 DESCRIPTION:Chance of rain: 8%\nCloudy. Winds southwesterly 20 to 25 km/h 
  tending southerly 25 to 35 km/h in the morning then becoming light in the
-  late evening.\n\nData: Bendigo (BOM API)\nForecast updated: 5:22 pm AEDT
+  late evening.\n\nData: Bendigo (BOM API)\nForecast updated: 9:58 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261225@bendigo
-DTSTAMP:20261223T070059Z
+DTSTAMP:20261223T110059Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
-SUMMARY:⛅ 10°/25° Partly cloudy
+SUMMARY:⛅ 10°/25° Mostly sunny
 DESCRIPTION:Chance of rain: 2%\nPartly cloudy. Light winds becoming southe
  rly 15 to 25 km/h in the morning then tending southeasterly 25 to 35 km/h
   in the middle of the day.\n\nData: Bendigo (BOM API)\nForecast updated: 
- 5:22 pm AEDT
+ 9:58 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261226@bendigo
-DTSTAMP:20261223T070059Z
+DTSTAMP:20261223T110059Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:☁️ 12°/24° Partly cloudy
@@ -52,51 +52,51 @@ DESCRIPTION:Chance of rain: 32%\n25% chance of at least 0.5 mm\n10% chance
   of at least 3.4 mm\nPartly cloudy. Slight chance of a shower\, most like
  ly in the afternoon. Winds southeasterly 15 to 25 km/h tending southerly 
  15 to 20 km/h during the evening.\n\nData: Bendigo (BOM API)\nForecast up
- dated: 5:22 pm AEDT
+ dated: 9:58 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261227@bendigo
-DTSTAMP:20261223T070059Z
+DTSTAMP:20261223T110059Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:☁️ 15°/28° Cloudy
 DESCRIPTION:Chance of rain: 16%\n10% chance of at least 0.5 mm\nCloudy. Sl
  ight chance of a shower. Light winds.\n\nData: Bendigo (BOM API)\nForecas
- t updated: 5:22 pm AEDT
+ t updated: 9:58 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261228@bendigo
-DTSTAMP:20261223T070059Z
+DTSTAMP:20261223T110059Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:☀️ 14°/34° Sunny
 DESCRIPTION:Chance of rain: 2%\nSunny. Light winds.\n\nData: Bendigo (BOM 
- API)\nForecast updated: 5:22 pm AEDT
+ API)\nForecast updated: 9:58 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261229@bendigo
-DTSTAMP:20261223T070059Z
+DTSTAMP:20261223T110059Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:⛅ 19°/38° Mostly sunny
 DESCRIPTION:Chance of rain: 14%\n10% chance of at least 0.5 mm\nMostly sun
  ny. Winds northeast to southeasterly 15 to 20 km/h tending north to north
  westerly 20 to 25 km/h during the day.\n\nData: Bendigo (BOM API)\nForeca
- st updated: 5:22 pm AEDT
+ st updated: 9:58 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261230@bendigo
-DTSTAMP:20261223T070059Z
+DTSTAMP:20261223T110059Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:☁️ 15°/23° Partly cloudy
 DESCRIPTION:Chance of rain: 12%\n10% chance of at least 0.3 mm\nPartly clo
  udy. Winds southwesterly 15 to 25 km/h tending southerly later.\n\nData: 
- Bendigo (BOM API)\nForecast updated: 5:22 pm AEDT
+ Bendigo (BOM API)\nForecast updated: 9:58 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
