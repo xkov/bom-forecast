@@ -8,21 +8,21 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:bom-forecast-20261223@brunswick
-DTSTAMP:20261222T230057Z
+DTSTAMP:20261223T000109Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
-SUMMARY:🌧️ 17°/21° Showers. Becoming windy
+SUMMARY:🌧️ 17°/21° Rain. Becoming windy
 DESCRIPTION:Chance of rain: 97%\n75% chance of at least 7.2 mm\n50% chance
   of at least 18.3 mm\n25% chance of at least 37.3 mm\n10% chance of at le
- ast 62.4 mm\nCloudy. Very high chance of showers. The chance of a thunder
- storm about the nearby hills in the early afternoon. Winds westerly 20 to
-  30 km/h tending southwesterly 30 to 45 km/h in the middle of the day.\n\
- nData: Brunswick (BOM API)\nForecast updated: 9:55 am AEDT
+ ast 62.4 mm\nCloudy. Very high chance of rain. The chance of a thundersto
+ rm in the morning and early afternoon. Winds westerly 20 to 30 km/h tendi
+ ng southwesterly 30 to 45 km/h in the middle of the day.\n\nData: Brunswi
+ ck (BOM API)\nForecast updated: 11:00 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261224@brunswick
-DTSTAMP:20261222T230057Z
+DTSTAMP:20261223T000109Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:🌧️ 12°/19° Shower or two
@@ -31,24 +31,24 @@ DESCRIPTION:Chance of rain: 77%\n75% chance of at least 0.3 mm\n50% chance
  t 5.3 mm\nCloudy. High chance of showers\, most likely in the morning and
   early afternoon. Winds southwesterly 25 to 35 km/h turning southerly 30 
  to 45 km/h during the morning then decreasing to 20 to 30 km/h in the lat
- e evening.\n\nData: Brunswick (BOM API)\nForecast updated: 9:55 am AEDT
+ e evening.\n\nData: Brunswick (BOM API)\nForecast updated: 11:00 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261225@brunswick
-DTSTAMP:20261222T230057Z
+DTSTAMP:20261223T000109Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:⛅ 13°/23° Partly cloudy
 DESCRIPTION:Chance of rain: 15%\n10% chance of at least 0.4 mm\nPartly clo
  udy. Winds southerly 20 to 30 km/h turning southeasterly 15 to 25 km/h du
- ring the evening.\n\nData: Brunswick (BOM API)\nForecast updated: 9:55 am
-  AEDT
+ ring the evening.\n\nData: Brunswick (BOM API)\nForecast updated: 11:00 a
+ m AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261226@brunswick
-DTSTAMP:20261222T230057Z
+DTSTAMP:20261223T000109Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:🌧️ 14°/23° Shower or two
@@ -56,42 +56,42 @@ DESCRIPTION:Chance of rain: 73%\n50% chance of at least 1.9 mm\n25% chance
   of at least 7 mm\n10% chance of at least 15.7 mm\nCloudy. High chance of
   showers. The chance of a thunderstorm in the afternoon and evening. Wind
  s south to southeasterly 20 to 30 km/h.\n\nData: Brunswick (BOM API)\nFor
- ecast updated: 9:55 am AEDT
+ ecast updated: 11:00 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261227@brunswick
-DTSTAMP:20261222T230057Z
+DTSTAMP:20261223T000109Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:🌧️ 16°/24° Shower or two clearing
 DESCRIPTION:Chance of rain: 41%\n25% chance of at least 1.1 mm\n10% chance
   of at least 4.4 mm\nCloudy. Medium chance of showers. Winds south to sou
  thwesterly 15 to 20 km/h.\n\nData: Brunswick (BOM API)\nForecast updated:
-  9:55 am AEDT
+  11:00 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261228@brunswick
-DTSTAMP:20261222T230057Z
+DTSTAMP:20261223T000109Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:⛅ 15°/32° Mostly sunny
 DESCRIPTION:Chance of rain: 7%\nMostly sunny. Light winds becoming southea
  st to southwesterly 15 to 20 km/h during the day.\n\nData: Brunswick (BOM
-  API)\nForecast updated: 9:55 am AEDT
+  API)\nForecast updated: 11:00 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261229@brunswick
-DTSTAMP:20261222T230057Z
+DTSTAMP:20261223T000109Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:⛅ 19°/38° Mostly sunny
 DESCRIPTION:Chance of rain: 21%\n10% chance of at least 1.3 mm\nMostly sun
  ny day. Slight chance of a shower later in the day. Winds northerly 20 to
   30 km/h shifting west to southwesterly 15 to 25 km/h later.\n\nData: Bru
- nswick (BOM API)\nForecast updated: 9:55 am AEDT
+ nswick (BOM API)\nForecast updated: 11:00 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
