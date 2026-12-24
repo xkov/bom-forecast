@@ -8,30 +8,30 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:bom-forecast-20261224@bendigo
-DTSTAMP:20261224T060054Z
+DTSTAMP:20261224T070054Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:⛅ 10°/20° Partly cloudy
 DESCRIPTION:Chance of rain: 10%\n10% chance of at least 0.2 mm\nPartly clo
  udy. Winds southerly 25 to 35 km/h decreasing to 15 to 25 km/h in the eve
  ning then becoming light in the late evening.\n\nData: Bendigo (BOM API)\
- nForecast updated: 4:30 pm AEDT
+ nForecast updated: 5:00 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261225@bendigo
-DTSTAMP:20261224T060054Z
+DTSTAMP:20261224T070054Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:⛅ 10°/25° Mostly sunny
 DESCRIPTION:Chance of rain: 2%\nMostly sunny. Winds southerly 15 to 20 km/
  h tending southeasterly 25 to 35 km/h in the morning.\n\nData: Bendigo (B
- OM API)\nForecast updated: 4:30 pm AEDT
+ OM API)\nForecast updated: 5:00 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261226@bendigo
-DTSTAMP:20261224T060054Z
+DTSTAMP:20261224T070054Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:⛅ 12°/25° Partly cloudy
@@ -39,62 +39,62 @@ DESCRIPTION:Chance of rain: 25%\n25% chance of at least 0.2 mm\n10% chance
   of at least 1.6 mm\nPartly cloudy. Slight chance of a shower in the afte
  rnoon and early evening. Winds southeasterly 15 to 25 km/h tending southe
  rly 15 to 20 km/h in the evening then becoming light in the late evening.
- \n\nData: Bendigo (BOM API)\nForecast updated: 4:30 pm AEDT
+ \n\nData: Bendigo (BOM API)\nForecast updated: 5:00 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261227@bendigo
-DTSTAMP:20261224T060054Z
+DTSTAMP:20261224T070054Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:☁️ 14°/29° Cloudy
 DESCRIPTION:Chance of rain: 30%\n25% chance of at least 0.3 mm\n10% chance
   of at least 1.9 mm\nCloudy. Slight chance of a shower in the morning and
   afternoon. Light winds becoming south to southeasterly 15 to 20 km/h dur
- ing the evening.\n\nData: Bendigo (BOM API)\nForecast updated: 4:30 pm AE
+ ing the evening.\n\nData: Bendigo (BOM API)\nForecast updated: 5:00 pm AE
  DT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261228@bendigo
-DTSTAMP:20261224T060054Z
+DTSTAMP:20261224T070054Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:☀️ 15°/34° Sunny
 DESCRIPTION:Chance of rain: 2%\nSunny. Light winds.\n\nData: Bendigo (BOM 
- API)\nForecast updated: 4:30 pm AEDT
+ API)\nForecast updated: 5:00 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261229@bendigo
-DTSTAMP:20261224T060054Z
+DTSTAMP:20261224T070054Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:⛅ 19°/39° Partly cloudy
 DESCRIPTION:Chance of rain: 12%\n10% chance of at least 0.3 mm\nPartly clo
  udy. Light winds becoming west to northwesterly 20 to 30 km/h during the 
- day.\n\nData: Bendigo (BOM API)\nForecast updated: 4:30 pm AEDT
+ day.\n\nData: Bendigo (BOM API)\nForecast updated: 5:00 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261230@bendigo
-DTSTAMP:20261224T060054Z
+DTSTAMP:20261224T070054Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:⛅ 14°/24° Partly cloudy
 DESCRIPTION:Chance of rain: 12%\n10% chance of at least 0.3 mm\nPartly clo
  udy. Winds southwesterly 20 to 30 km/h tending southerly 15 to 20 km/h la
- ter.\n\nData: Bendigo (BOM API)\nForecast updated: 4:30 pm AEDT
+ ter.\n\nData: Bendigo (BOM API)\nForecast updated: 5:00 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261231@bendigo
-DTSTAMP:20261224T060054Z
+DTSTAMP:20261224T070054Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:☁️ 10°/23° Partly cloudy
 DESCRIPTION:Chance of rain: 5%\nPartly cloudy. Winds south to southwesterl
- y 15 to 20 km/h.\n\nData: Bendigo (BOM API)\nForecast updated: 4:30 pm AE
+ y 15 to 20 km/h.\n\nData: Bendigo (BOM API)\nForecast updated: 5:00 pm AE
  DT
 TRANSP:TRANSPARENT
 END:VEVENT
