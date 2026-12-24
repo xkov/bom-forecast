@@ -8,21 +8,21 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:bom-forecast-20261225@brunswick
-DTSTAMP:20261224T210050Z
+DTSTAMP:20261224T230055Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
-SUMMARY:⛅ 13°/23° Partly cloudy
-DESCRIPTION:Chance of rain: 8%\nPartly cloudy. Winds southerly 20 to 30 km
- /h increasing to 35 km/h before turning southeasterly 15 to 25 km/h durin
- g the day.\n\nData: Brunswick (BOM API)\nForecast updated: 8:00 am AEDT
+SUMMARY:⛅ 13°/23° Mostly sunny
+DESCRIPTION:Chance of rain: 8%\nMostly sunny. Winds south to southeasterly
+  25 to 35 km/h.\n\nData: Brunswick (BOM API)\nForecast updated: 8:00 am A
+ EDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261226@brunswick
-DTSTAMP:20261224T210050Z
+DTSTAMP:20261224T230055Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-SUMMARY:🌧️ 14°/24° Shower or two
+SUMMARY:🌧️ 14°/24° Showers increasing
 DESCRIPTION:Chance of rain: 72%\n50% chance of at least 1.6 mm\n25% chance
   of at least 5.2 mm\n10% chance of at least 12.2 mm\nCloudy. High chance 
  of showers\, most likely in the morning and afternoon. Winds south to sou
@@ -32,34 +32,32 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261227@brunswick
-DTSTAMP:20261224T210050Z
+DTSTAMP:20261224T230055Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:🌧️ 17°/25° Shower or two clearing
 DESCRIPTION:Chance of rain: 48%\n25% chance of at least 2 mm\n10% chance o
- f at least 6.2 mm\nCloudy. Medium chance of showers\, most likely in the 
- morning and afternoon. Winds southeast to southwesterly 15 to 20 km/h bec
- oming light during the morning then becoming south to southwesterly 15 to
-  25 km/h during the day.\n\nData: Brunswick (BOM API)\nForecast updated: 
- 8:00 am AEDT
+ f at least 6.2 mm\nCloudy. Medium chance of showers in the morning and af
+ ternoon. Winds southeast to southwesterly 15 to 20 km/h becoming light du
+ ring the morning then becoming south to southwesterly 15 to 25 km/h durin
+ g the day.\n\nData: Brunswick (BOM API)\nForecast updated: 8:00 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261228@brunswick
-DTSTAMP:20261224T210050Z
+DTSTAMP:20261224T230055Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
-SUMMARY:⛅ 16°/32° Cloud clearing
-DESCRIPTION:Chance of rain: 10%\n10% chance of at least 0.2 mm\nCloud clea
- ring. The chance of fog in the morning\, mainly about the nearby hills. L
- ight winds becoming south to southeasterly 15 to 20 km/h during the after
- noon then becoming light during the evening.\n\nData: Brunswick (BOM API)
- \nForecast updated: 8:00 am AEDT
+SUMMARY:⛅ 16°/32° Mostly sunny
+DESCRIPTION:Chance of rain: 10%\n10% chance of at least 0.2 mm\nThe chance
+  of morning fog. Mostly sunny day. Light winds becoming east to southeast
+ erly 15 to 20 km/h during the afternoon then becoming light during the ev
+ ening.\n\nData: Brunswick (BOM API)\nForecast updated: 8:00 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261229@brunswick
-DTSTAMP:20261224T210050Z
+DTSTAMP:20261224T230055Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:⛅ 21°/38° Partly cloudy
@@ -71,19 +69,19 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261230@brunswick
-DTSTAMP:20261224T210050Z
+DTSTAMP:20261224T230055Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:🌧️ 15°/21° Shower or two
 DESCRIPTION:Chance of rain: 49%\n25% chance of at least 1.4 mm\n10% chance
-  of at least 4.2 mm\nCloudy. Medium chance of showers. Winds south to sou
- thwesterly 20 to 30 km/h.\n\nData: Brunswick (BOM API)\nForecast updated:
-  8:00 am AEDT
+  of at least 4.2 mm\nCloudy. Medium chance of showers. Winds southwesterl
+ y 15 to 25 km/h turning southerly 20 to 30 km/h during the day.\n\nData: 
+ Brunswick (BOM API)\nForecast updated: 8:00 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261231@brunswick
-DTSTAMP:20261224T210050Z
+DTSTAMP:20261224T230055Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:🌧️ 12°/20° Possible shower
