@@ -8,19 +8,18 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:bom-forecast-20261225@brunswick
-DTSTAMP:20261224T130056Z
+DTSTAMP:20261224T150051Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:⛅ 13°/23° Partly cloudy
 DESCRIPTION:Chance of rain: 8%\nPartly cloudy. Winds southerly 20 to 30 km
  /h increasing to 35 km/h before turning southeasterly 15 to 25 km/h durin
- g the day.\n\nData: Brunswick (BOM API)\nForecast updated: Thu 24 Dec\, 1
- 1:14 pm AEDT
+ g the day.\n\nData: Brunswick (BOM API)\nForecast updated: 2:00 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261226@brunswick
-DTSTAMP:20261224T130056Z
+DTSTAMP:20261224T150051Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:🌧️ 14°/24° Shower or two
@@ -28,12 +27,12 @@ DESCRIPTION:Chance of rain: 74%\n75% chance of at least 0.1 mm\n50% chance
   of at least 1.7 mm\n25% chance of at least 5.5 mm\n10% chance of at leas
  t 12.5 mm\nCloudy. High chance of showers\, most likely in the morning an
  d afternoon. Winds south to southeasterly 20 to 30 km/h.\n\nData: Brunswi
- ck (BOM API)\nForecast updated: Thu 24 Dec\, 11:14 pm AEDT
+ ck (BOM API)\nForecast updated: 2:00 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261227@brunswick
-DTSTAMP:20261224T130056Z
+DTSTAMP:20261224T150051Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:🌧️ 17°/25° Shower or two
@@ -42,55 +41,54 @@ DESCRIPTION:Chance of rain: 49%\n50% chance of at least 0.1 mm\n25% chance
   of showers\, most likely in the morning and afternoon. Winds southeast t
  o southwesterly 15 to 20 km/h becoming light during the morning then beco
  ming south to southwesterly 15 to 25 km/h during the day.\n\nData: Brunsw
- ick (BOM API)\nForecast updated: Thu 24 Dec\, 11:14 pm AEDT
+ ick (BOM API)\nForecast updated: 2:00 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261228@brunswick
-DTSTAMP:20261224T130056Z
+DTSTAMP:20261224T150051Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:⛅ 17°/32° Cloud clearing
 DESCRIPTION:Chance of rain: 10%\n10% chance of at least 0.2 mm\nCloud clea
  ring. Light winds becoming southeast to southwesterly 15 to 20 km/h durin
  g the afternoon then becoming light during the evening.\n\nData: Brunswic
- k (BOM API)\nForecast updated: Thu 24 Dec\, 11:14 pm AEDT
+ k (BOM API)\nForecast updated: 2:00 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261229@brunswick
-DTSTAMP:20261224T130056Z
+DTSTAMP:20261224T150051Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:⛅ 21°/37° Partly cloudy
 DESCRIPTION:Chance of rain: 20%\n10% chance of at least 1.9 mm\nMostly sun
  ny. Slight chance of a shower. Winds northerly 25 to 35 km/h shifting wes
  t to southwesterly 20 to 30 km/h during the day.\n\nData: Brunswick (BOM 
- API)\nForecast updated: Thu 24 Dec\, 11:14 pm AEDT
+ API)\nForecast updated: 2:00 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261230@brunswick
-DTSTAMP:20261224T130056Z
+DTSTAMP:20261224T150051Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:🌧️ 15°/22° Shower or two
 DESCRIPTION:Chance of rain: 49%\n25% chance of at least 1.4 mm\n10% chance
   of at least 4.2 mm\nCloudy. Medium chance of showers. Winds south to sou
  thwesterly 20 to 30 km/h.\n\nData: Brunswick (BOM API)\nForecast updated:
-  Thu 24 Dec\, 11:14 pm AEDT
+  2:00 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261231@brunswick
-DTSTAMP:20261224T130056Z
+DTSTAMP:20261224T150051Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:🌧️ 12°/20° Possible shower
 DESCRIPTION:Chance of rain: 39%\n25% chance of at least 0.7 mm\n10% chance
   of at least 2.9 mm\nCloudy. Medium chance of showers. Winds southerly 20
-  to 30 km/h.\n\nData: Brunswick (BOM API)\nForecast updated: Thu 24 Dec\,
-  11:14 pm AEDT
+  to 30 km/h.\n\nData: Brunswick (BOM API)\nForecast updated: 2:00 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
