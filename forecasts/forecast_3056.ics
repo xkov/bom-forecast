@@ -8,7 +8,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:bom-forecast-20261224@brunswick
-DTSTAMP:20261224T000106Z
+DTSTAMP:20261224T010100Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:🌧️ 12°/19° Shower or two. Becoming windy
@@ -16,25 +16,25 @@ DESCRIPTION:Chance of rain: 77%\n75% chance of at least 0.2 mm\n50% chance
   of at least 1.2 mm\n25% chance of at least 3.2 mm\n10% chance of at leas
  t 5.1 mm\nCloudy. Medium chance of showers\, becoming less likely in the 
  afternoon. Winds southerly 25 to 40 km/h decreasing to 15 to 20 km/h in t
- he late evening.\n\nData: Brunswick (BOM API)\nForecast updated: 11:00 am
+ he late evening.\n\nData: Brunswick (BOM API)\nForecast updated: 11:31 am
   AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261225@brunswick
-DTSTAMP:20261224T000106Z
+DTSTAMP:20261224T010100Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:⛅ 13°/23° Partly cloudy
 DESCRIPTION:Chance of rain: 10%\n10% chance of at least 0.2 mm\nPartly clo
  udy. Winds southerly 20 to 30 km/h turning southeasterly 15 to 25 km/h du
  ring the afternoon and evening.\n\nData: Brunswick (BOM API)\nForecast up
- dated: 11:00 am AEDT
+ dated: 11:31 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261226@brunswick
-DTSTAMP:20261224T000106Z
+DTSTAMP:20261224T010100Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:🌧️ 14°/23° Shower or two
@@ -42,12 +42,12 @@ DESCRIPTION:Chance of rain: 68%\n50% chance of at least 1 mm\n25% chance o
  f at least 3.9 mm\n10% chance of at least 8.7 mm\nCloudy. High chance of 
  showers. The chance of a thunderstorm in the afternoon and evening. Winds
   south to southeasterly 20 to 30 km/h.\n\nData: Brunswick (BOM API)\nFore
- cast updated: 11:00 am AEDT
+ cast updated: 11:31 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261227@brunswick
-DTSTAMP:20261224T000106Z
+DTSTAMP:20261224T010100Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:🌧️ 17°/26° Shower or two
@@ -56,23 +56,23 @@ DESCRIPTION:Chance of rain: 51%\n50% chance of at least 0.2 mm\n25% chance
  f showers in the morning and afternoon. Winds southeast to southwesterly 
  15 to 20 km/h tending west to southwesterly during the morning then tendi
  ng south to southwesterly 15 to 25 km/h during the afternoon.\n\nData: Br
- unswick (BOM API)\nForecast updated: 11:00 am AEDT
+ unswick (BOM API)\nForecast updated: 11:31 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261228@brunswick
-DTSTAMP:20261224T000106Z
+DTSTAMP:20261224T010100Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:⛅ 16°/31° Mostly sunny
 DESCRIPTION:Chance of rain: 7%\nMostly sunny. Light winds becoming south t
  o southeasterly 15 to 20 km/h during the day.\n\nData: Brunswick (BOM API
- )\nForecast updated: 11:00 am AEDT
+ )\nForecast updated: 11:31 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261229@brunswick
-DTSTAMP:20261224T000106Z
+DTSTAMP:20261224T010100Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:⛅ 19°/38° Partly cloudy
@@ -80,19 +80,19 @@ DESCRIPTION:Chance of rain: 25%\n25% chance of at least 0.2 mm\n10% chance
   of at least 2.6 mm\nSunny morning. Slight chance of a shower later in th
  e day. Winds northerly 20 to 30 km/h increasing to 35 km/h before shiftin
  g west to southwesterly 15 to 25 km/h later.\n\nData: Brunswick (BOM API)
- \nForecast updated: 11:00 am AEDT
+ \nForecast updated: 11:31 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261230@brunswick
-DTSTAMP:20261224T000106Z
+DTSTAMP:20261224T010100Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:🌧️ 16°/24° Shower or two
 DESCRIPTION:Chance of rain: 50%\n50% chance of at least 0.2 mm\n25% chance
   of at least 1.6 mm\n10% chance of at least 4.8 mm\nPartly cloudy. Medium
   chance of showers. Winds southwesterly 25 to 35 km/h.\n\nData: Brunswick
-  (BOM API)\nForecast updated: 11:00 am AEDT
+  (BOM API)\nForecast updated: 11:31 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
