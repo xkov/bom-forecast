@@ -8,18 +8,18 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:bom-forecast-20261225@bentleigh-east
-DTSTAMP:20261225T070052Z
+DTSTAMP:20261225T080049Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:⛅ 15°/25° Mostly clear
 DESCRIPTION:Chance of rain: 6%\nMostly clear. Winds south to southeasterly
   25 to 35 km/h decreasing to 15 to 25 km/h in the late evening.\n\nData: 
- Bentleigh East (BOM API)\nForecast updated: 5:48 pm AEDT
+ Bentleigh East (BOM API)\nForecast updated: 6:51 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261226@bentleigh-east
-DTSTAMP:20261225T070052Z
+DTSTAMP:20261225T080049Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:🌧️ 15°/24° Shower or two
@@ -28,12 +28,12 @@ DESCRIPTION:Chance of rain: 71%\n50% chance of at least 1.3 mm\n25% chance
  showers\, most likely in the morning and afternoon. The chance of a thund
  erstorm about the nearby hills in the late afternoon and evening. Winds s
  outh to southeasterly 20 to 30 km/h.\n\nData: Bentleigh East (BOM API)\nF
- orecast updated: 5:48 pm AEDT
+ orecast updated: 6:51 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261227@bentleigh-east
-DTSTAMP:20261225T070052Z
+DTSTAMP:20261225T080049Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:🌧️ 17°/24° Shower or two clearing
@@ -42,24 +42,24 @@ DESCRIPTION:Chance of rain: 52%\n50% chance of at least 0.3 mm\n25% chance
   of showers\, most likely in the morning and afternoon. Winds south to so
  utheasterly 15 to 20 km/h becoming light before dawn then becoming south 
  to southwesterly 15 to 25 km/h in the middle of the day.\n\nData: Bentlei
- gh East (BOM API)\nForecast updated: 5:48 pm AEDT
+ gh East (BOM API)\nForecast updated: 6:51 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261228@bentleigh-east
-DTSTAMP:20261225T070052Z
+DTSTAMP:20261225T080049Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:☀️ 16°/32° Sunny
 DESCRIPTION:Chance of rain: 8%\nThe chance of morning fog. Mostly sunny da
  y. Light winds becoming southeasterly 15 to 20 km/h during the afternoon 
  then becoming light during the evening.\n\nData: Bentleigh East (BOM API)
- \nForecast updated: 5:48 pm AEDT
+ \nForecast updated: 6:51 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261229@bentleigh-east
-DTSTAMP:20261225T070052Z
+DTSTAMP:20261225T080049Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:⛅ 22°/37° Partly cloudy
@@ -67,12 +67,12 @@ DESCRIPTION:Chance of rain: 17%\n10% chance of at least 1.7 mm\nPartly clo
  udy. Slight chance of a shower. The chance of a thunderstorm in the after
  noon. Winds northerly 25 to 40 km/h shifting southwesterly 25 to 35 km/h 
  during the evening.\n\nData: Bentleigh East (BOM API)\nForecast updated: 
- 5:48 pm AEDT
+ 6:51 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261230@bentleigh-east
-DTSTAMP:20261225T070052Z
+DTSTAMP:20261225T080049Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:🌧️ 16°/22° Shower or two
@@ -80,30 +80,30 @@ DESCRIPTION:Chance of rain: 52%\n50% chance of at least 0.3 mm\n25% chance
   of at least 1.4 mm\n10% chance of at least 4 mm\nCloudy. Medium chance o
  f showers. Winds southwesterly 15 to 25 km/h turning southerly 20 to 30 k
  m/h during the day.\n\nData: Bentleigh East (BOM API)\nForecast updated: 
- 5:48 pm AEDT
+ 6:51 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261231@bentleigh-east
-DTSTAMP:20261225T070052Z
+DTSTAMP:20261225T080049Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:🌧️ 13°/19° Possible shower
 DESCRIPTION:Chance of rain: 43%\n25% chance of at least 1 mm\n10% chance o
  f at least 3.8 mm\nCloudy. Medium chance of showers. Winds south to south
  westerly 20 to 30 km/h.\n\nData: Bentleigh East (BOM API)\nForecast updat
- ed: 5:48 pm AEDT
+ ed: 6:51 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20270101@bentleigh-east
-DTSTAMP:20261225T070052Z
+DTSTAMP:20261225T080049Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:⛅ 13°/22° Partly cloudy
 DESCRIPTION:Chance of rain: 13%\n10% chance of at least 0.3 mm\nPartly clo
  udy. Winds south to southwesterly 15 to 25 km/h.\n\nData: Bentleigh East 
- (BOM API)\nForecast updated: 5:48 pm AEDT
+ (BOM API)\nForecast updated: 6:51 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
