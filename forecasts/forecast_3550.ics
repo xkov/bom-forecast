@@ -8,81 +8,81 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:bom-forecast-20261225@bendigo
-DTSTAMP:20261224T230056Z
+DTSTAMP:20261225T000112Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:⛅ 10°/25° Sunny
-DESCRIPTION:Chance of rain: 1%\nCloud clearing. Winds southerly 15 to 20 k
- m/h tending southeasterly 25 to 35 km/h in the morning.\n\nData: Bendigo 
- (BOM API)\nForecast updated: 8:00 am AEDT
+DESCRIPTION:Chance of rain: 1%\nSunny. Winds southeasterly 25 to 35 km/h.\
+ n\nData: Bendigo (BOM API)\nForecast updated: 10:54 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261226@bendigo
-DTSTAMP:20261224T230056Z
+DTSTAMP:20261225T000112Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:🌧️ 12°/25° Shower or two
-DESCRIPTION:Chance of rain: 43%\n25% chance of at least 1.3 mm\n10% chance
-  of at least 4.2 mm\nPartly cloudy. Medium chance of showers\, most likel
- y in the morning and afternoon. Winds southeasterly 15 to 25 km/h tending
-  southerly 15 to 20 km/h in the evening then becoming light in the late e
- vening.\n\nData: Bendigo (BOM API)\nForecast updated: 8:00 am AEDT
+DESCRIPTION:Chance of rain: 54%\n50% chance of at least 0.3 mm\n25% chance
+  of at least 1.8 mm\n10% chance of at least 4.7 mm\nPartly cloudy. Medium
+  chance of showers\, most likely in the morning and afternoon. Winds sout
+ heasterly 15 to 25 km/h tending southerly 15 to 20 km/h in the evening th
+ en becoming light in the late evening.\n\nData: Bendigo (BOM API)\nForeca
+ st updated: 10:54 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261227@bendigo
-DTSTAMP:20261224T230056Z
+DTSTAMP:20261225T000112Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-SUMMARY:🌧️ 15°/29° Possible shower
-DESCRIPTION:Chance of rain: 38%\n25% chance of at least 0.8 mm\n10% chance
-  of at least 3.6 mm\nCloudy. Medium chance of showers\, most likely in th
- e morning and afternoon. Light winds.\n\nData: Bendigo (BOM API)\nForecas
- t updated: 8:00 am AEDT
+SUMMARY:🌧️ 15°/28° Possible shower
+DESCRIPTION:Chance of rain: 44%\n25% chance of at least 1.4 mm\n10% chance
+  of at least 4.4 mm\nCloudy. Medium chance of showers\, most likely in th
+ e afternoon. Light winds.\n\nData: Bendigo (BOM API)\nForecast updated: 1
+ 0:54 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261228@bendigo
-DTSTAMP:20261224T230056Z
+DTSTAMP:20261225T000112Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
-SUMMARY:☀️ 16°/35° Sunny
-DESCRIPTION:Chance of rain: 4%\nSunny. Light winds.\n\nData: Bendigo (BOM 
- API)\nForecast updated: 8:00 am AEDT
+SUMMARY:☀️ 15°/35° Sunny
+DESCRIPTION:Chance of rain: 3%\nSunny. Light winds.\n\nData: Bendigo (BOM 
+ API)\nForecast updated: 10:54 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261229@bendigo
-DTSTAMP:20261224T230056Z
+DTSTAMP:20261225T000112Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
-SUMMARY:⛅ 19°/39° Partly cloudy
+SUMMARY:⛅ 20°/39° Partly cloudy
 DESCRIPTION:Chance of rain: 11%\n10% chance of at least 0.3 mm\nPartly clo
- udy. Winds east to northeasterly 15 to 20 km/h shifting southwesterly 20 
- to 30 km/h during the day.\n\nData: Bendigo (BOM API)\nForecast updated: 
- 8:00 am AEDT
+ udy. Winds east to northeasterly 15 to 25 km/h shifting southwesterly 20 
+ to 30 km/h later.\n\nData: Bendigo (BOM API)\nForecast updated: 10:54 am 
+ AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261230@bendigo
-DTSTAMP:20261224T230056Z
+DTSTAMP:20261225T000112Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
-SUMMARY:☁️ 13°/23° Partly cloudy
-DESCRIPTION:Chance of rain: 10%\n10% chance of at least 0.2 mm\nCloudy. Wi
- nds south to southwesterly 15 to 25 km/h.\n\nData: Bendigo (BOM API)\nFor
- ecast updated: 8:00 am AEDT
+SUMMARY:☁️ 12°/24° Partly cloudy
+DESCRIPTION:Chance of rain: 12%\n10% chance of at least 0.3 mm\nPartly clo
+ udy. Winds southwesterly 15 to 25 km/h tending southerly later.\n\nData: 
+ Bendigo (BOM API)\nForecast updated: 10:54 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261231@bendigo
-DTSTAMP:20261224T230056Z
+DTSTAMP:20261225T000112Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-SUMMARY:☁️ 9°/21° Cloudy
-DESCRIPTION:Chance of rain: 4%\nPartly cloudy. Winds southerly 15 to 25 km
- /h.\n\nData: Bendigo (BOM API)\nForecast updated: 8:00 am AEDT
+SUMMARY:☁️ 10°/20° Cloudy
+DESCRIPTION:Chance of rain: 4%\nCloudy. Winds south to southwesterly 15 to
+  25 km/h.\n\nData: Bendigo (BOM API)\nForecast updated: 10:54 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
