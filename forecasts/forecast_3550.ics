@@ -8,7 +8,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:bom-forecast-20261226@bendigo
-DTSTAMP:20261225T180053Z
+DTSTAMP:20261225T184915Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:⛅ 12°/26° Partly cloudy
@@ -16,76 +16,76 @@ DESCRIPTION:Chance of rain: 33%\n25% chance of at least 0.4 mm\n10% chance
   of at least 1.7 mm\nPartly cloudy. Slight chance of a shower\, most like
  ly in the morning and early afternoon. Winds southeasterly 15 to 25 km/h 
  tending southerly 15 to 20 km/h in the evening then becoming light in the
-  late evening.\n\nData: Bendigo (BOM API)\nForecast updated: 5:00 am AEDT
+  late evening.\n\nData: Bendigo (BOM API)\nForecast updated: 5:35 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261227@bendigo
-DTSTAMP:20261225T180053Z
+DTSTAMP:20261225T184915Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:🌧️ 15°/29° Possible shower
 DESCRIPTION:Chance of rain: 35%\n25% chance of at least 0.6 mm\n10% chance
   of at least 2.7 mm\nPartly cloudy. Medium chance of showers\, most likel
  y in the afternoon and early evening. Light winds.\n\nData: Bendigo (BOM 
- API)\nForecast updated: 5:00 am AEDT
+ API)\nForecast updated: 5:35 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261228@bendigo
-DTSTAMP:20261225T180053Z
+DTSTAMP:20261225T184915Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:⛅ 15°/35° Mostly sunny
 DESCRIPTION:Chance of rain: 15%\n10% chance of at least 0.2 mm\nSunny morn
  ing. Slight chance of a shower in the afternoon. The chance of a thunders
  torm in the afternoon. Light winds.\n\nData: Bendigo (BOM API)\nForecast 
- updated: 5:00 am AEDT
+ updated: 5:35 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261229@bendigo
-DTSTAMP:20261225T180053Z
+DTSTAMP:20261225T184915Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:⛅ 20°/39° Partly cloudy
 DESCRIPTION:Chance of rain: 10%\n10% chance of at least 0.2 mm\nPartly clo
  udy. Winds east to northeasterly 15 to 25 km/h tending northwesterly 25 t
  o 35 km/h during the day then tending southwesterly 20 to 25 km/h during 
- the evening.\n\nData: Bendigo (BOM API)\nForecast updated: 5:00 am AEDT
+ the evening.\n\nData: Bendigo (BOM API)\nForecast updated: 5:35 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261230@bendigo
-DTSTAMP:20261225T180053Z
+DTSTAMP:20261225T184915Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:⛅ 12°/23° Partly cloudy
 DESCRIPTION:Chance of rain: 10%\n10% chance of at least 0.2 mm\nPartly clo
  udy. Winds southwesterly 15 to 25 km/h tending southerly 15 to 20 km/h la
- ter.\n\nData: Bendigo (BOM API)\nForecast updated: 5:00 am AEDT
+ ter.\n\nData: Bendigo (BOM API)\nForecast updated: 5:35 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261231@bendigo
-DTSTAMP:20261225T180053Z
+DTSTAMP:20261225T184915Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:☁️ 10°/21° Partly cloudy
 DESCRIPTION:Chance of rain: 9%\nPartly cloudy. Winds south to southwesterl
- y 15 to 25 km/h.\n\nData: Bendigo (BOM API)\nForecast updated: 5:00 am AE
+ y 15 to 25 km/h.\n\nData: Bendigo (BOM API)\nForecast updated: 5:35 am AE
  DT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20270101@bendigo
-DTSTAMP:20261225T180053Z
+DTSTAMP:20261225T184915Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:⛅ 8°/24° Mostly sunny
 DESCRIPTION:Chance of rain: 3%\nMostly sunny. Light winds becoming souther
  ly 15 to 20 km/h during the day.\n\nData: Bendigo (BOM API)\nForecast upd
- ated: 5:00 am AEDT
+ ated: 5:35 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

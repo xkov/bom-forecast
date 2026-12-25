@@ -8,7 +8,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:bom-forecast-20261226@brunswick
-DTSTAMP:20261225T180052Z
+DTSTAMP:20261225T184913Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:🌧️ 14°/23° Showers
@@ -17,12 +17,12 @@ DESCRIPTION:Chance of rain: 79%\n75% chance of at least 0.4 mm\n50% chance
  t 12.7 mm\nCloudy. High chance of showers\, most likely during the mornin
  g and afternoon. The chance of a thunderstorm about the nearby hills late
   this afternoon and evening. Winds south to southeasterly 20 to 30 km/h.\
- n\nData: Brunswick (BOM API)\nForecast updated: 4:36 am AEDT
+ n\nData: Brunswick (BOM API)\nForecast updated: 5:35 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261227@brunswick
-DTSTAMP:20261225T180052Z
+DTSTAMP:20261225T184913Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:🌧️ 17°/24° Shower or two clearing
@@ -31,25 +31,25 @@ DESCRIPTION:Chance of rain: 48%\n50% chance of at least 0.1 mm\n25% chance
   of showers in the morning and afternoon. The chance of a thunderstorm in
   the early afternoon. Winds south to southeasterly 15 to 20 km/h becoming
   light before dawn then becoming south to southwesterly 15 to 20 km/h in 
- the middle of the day.\n\nData: Brunswick (BOM API)\nForecast updated: 4:
- 36 am AEDT
+ the middle of the day.\n\nData: Brunswick (BOM API)\nForecast updated: 5:
+ 35 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261228@brunswick
-DTSTAMP:20261225T180052Z
+DTSTAMP:20261225T184913Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:⛅ 16°/33° Mostly sunny
 DESCRIPTION:Chance of rain: 8%\nThe chance of morning fog. Mostly sunny da
  y. Light winds becoming east to southeasterly 15 to 20 km/h during the af
  ternoon then becoming light during the evening.\n\nData: Brunswick (BOM A
- PI)\nForecast updated: 4:36 am AEDT
+ PI)\nForecast updated: 5:35 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261229@brunswick
-DTSTAMP:20261225T180052Z
+DTSTAMP:20261225T184913Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:⛅ 22°/38° Partly cloudy
@@ -57,42 +57,42 @@ DESCRIPTION:Chance of rain: 16%\n10% chance of at least 1.1 mm\nPartly clo
  udy. Slight chance of a shower. The chance of a thunderstorm in the after
  noon and evening. Winds northerly 25 to 35 km/h shifting southwesterly 20
   to 30 km/h during the evening.\n\nData: Brunswick (BOM API)\nForecast up
- dated: 4:36 am AEDT
+ dated: 5:35 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261230@brunswick
-DTSTAMP:20261225T180052Z
+DTSTAMP:20261225T184913Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:🌧️ 15°/22° Shower or two
 DESCRIPTION:Chance of rain: 52%\n50% chance of at least 0.3 mm\n25% chance
   of at least 1.4 mm\n10% chance of at least 3.8 mm\nCloudy. Medium chance
   of showers. Winds southwesterly 20 to 30 km/h.\n\nData: Brunswick (BOM A
- PI)\nForecast updated: 4:36 am AEDT
+ PI)\nForecast updated: 5:35 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261231@brunswick
-DTSTAMP:20261225T180052Z
+DTSTAMP:20261225T184913Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:🌧️ 13°/19° Shower or two
 DESCRIPTION:Chance of rain: 55%\n50% chance of at least 0.3 mm\n25% chance
   of at least 1.9 mm\n10% chance of at least 5.1 mm\nCloudy. Medium chance
   of showers. Winds southwesterly 20 to 30 km/h.\n\nData: Brunswick (BOM A
- PI)\nForecast updated: 4:36 am AEDT
+ PI)\nForecast updated: 5:35 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20270101@brunswick
-DTSTAMP:20261225T180052Z
+DTSTAMP:20261225T184913Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:☁️ 13°/22° Partly cloudy
 DESCRIPTION:Chance of rain: 14%\n10% chance of at least 0.4 mm\nPartly clo
  udy. Winds south to southwesterly 15 to 25 km/h.\n\nData: Brunswick (BOM 
- API)\nForecast updated: 4:36 am AEDT
+ API)\nForecast updated: 5:35 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
