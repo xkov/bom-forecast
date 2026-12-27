@@ -8,7 +8,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:bom-forecast-20261228@bentleigh-east
-DTSTAMP:20261227T195204Z
+DTSTAMP:20261227T200050Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:⛅ 17°/35° Cloud clearing
@@ -16,12 +16,12 @@ DESCRIPTION:Chance of rain: 9%\nMostly sunny. Patchy fog in the early morn
  ing\, mainly about the nearby hills. Winds northwest to northeasterly 15 
  to 20 km/h tending east to northeasterly in the evening then tending nort
  h to northeasterly 15 to 25 km/h in the late evening.\n\nData: Bentleigh 
- East (BOM API)\nForecast updated: 6:45 am AEDT
+ East (BOM API)\nForecast updated: 6:58 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261229@bentleigh-east
-DTSTAMP:20261227T195204Z
+DTSTAMP:20261227T200050Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:⛅ 24°/40° Late cool change. Windy
@@ -30,12 +30,12 @@ DESCRIPTION:Chance of rain: 12%\n10% chance of at least 0.2 mm\nMostly sun
  e afternoon and evening\, possibly severe with damaging winds. Winds nort
  h to northeasterly 20 to 30 km/h becoming northerly 30 to 45 km/h in the 
  early morning then shifting south to southwesterly 15 to 25 km/h in the e
- vening.\n\nData: Bentleigh East (BOM API)\nForecast updated: 6:45 am AEDT
+ vening.\n\nData: Bentleigh East (BOM API)\nForecast updated: 6:58 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261230@bentleigh-east
-DTSTAMP:20261227T195204Z
+DTSTAMP:20261227T200050Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:🌧️ 16°/21° Shower or two
@@ -44,12 +44,12 @@ DESCRIPTION:Chance of rain: 59%\n50% chance of at least 0.4 mm\n25% chance
   of showers. Winds south to southwesterly 15 to 25 km/h tending west to s
  outhwesterly 20 to 30 km/h during the morning then tending south to south
  westerly during the afternoon.\n\nData: Bentleigh East (BOM API)\nForecas
- t updated: 6:45 am AEDT
+ t updated: 6:58 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261231@bentleigh-east
-DTSTAMP:20261227T195204Z
+DTSTAMP:20261227T200050Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:🌧️ 13°/19° Shower or two
@@ -57,40 +57,40 @@ DESCRIPTION:Chance of rain: 53%\n50% chance of at least 0.3 mm\n25% chance
   of at least 2.1 mm\n10% chance of at least 5.3 mm\nCloudy. Medium chance
   of showers\, most likely in the morning and afternoon. Winds south to so
  uthwesterly 20 to 30 km/h.\n\nData: Bentleigh East (BOM API)\nForecast up
- dated: 6:45 am AEDT
+ dated: 6:58 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20270101@bentleigh-east
-DTSTAMP:20261227T195204Z
+DTSTAMP:20261227T200050Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:☁️ 13°/21° Cloudy
 DESCRIPTION:Chance of rain: 21%\n10% chance of at least 1 mm\nCloudy. Slig
  ht chance of a shower during the morning. Winds southerly 15 to 25 km/h.\
- n\nData: Bentleigh East (BOM API)\nForecast updated: 6:45 am AEDT
+ n\nData: Bentleigh East (BOM API)\nForecast updated: 6:58 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20270102@bentleigh-east
-DTSTAMP:20261227T195204Z
+DTSTAMP:20261227T200050Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:⛅ 13°/25° Mostly sunny
 DESCRIPTION:Chance of rain: 6%\nSunny. Light winds becoming south to south
  westerly 15 to 25 km/h during the day.\n\nData: Bentleigh East (BOM API)\
- nForecast updated: 6:45 am AEDT
+ nForecast updated: 6:58 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20270103@bentleigh-east
-DTSTAMP:20261227T195204Z
+DTSTAMP:20261227T200050Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:⛅ 15°/23° Mostly sunny
 DESCRIPTION:Chance of rain: 14%\n10% chance of at least 0.4 mm\nPartly clo
  udy. Light winds becoming south to southwesterly 15 to 25 km/h during the
-  morning.\n\nData: Bentleigh East (BOM API)\nForecast updated: 6:45 am AE
+  morning.\n\nData: Bentleigh East (BOM API)\nForecast updated: 6:58 am AE
  DT
 TRANSP:TRANSPARENT
 END:VEVENT
