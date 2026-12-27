@@ -8,21 +8,21 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:bom-forecast-20261227@melbourne
-DTSTAMP:20261227T030057Z
+DTSTAMP:20261227T040054Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:⛅ 18°/25° Partly cloudy
 DESCRIPTION:Chance of rain: 38%\n25% chance of at least 2.1 mm\n10% chance
-  of at least 5 mm\nPartly cloudy. Medium chance of showers\, becoming les
- s likely in the late afternoon and evening. The chance of a thunderstorm.
-  Winds west to southwesterly 15 to 20 km/h tending south to southwesterly
-  15 to 25 km/h in the early afternoon then becoming light in the late eve
- ning.\n\nData: Melbourne (BOM API)\nForecast updated: 2:00 pm AEDT
+  of at least 5 mm\nPartly cloudy. Slight chance of a shower about the nea
+ rby hills\, becoming less likely in the late afternoon and evening. Near 
+ zero chance of rain elsewhere. The chance of a thunderstorm. Winds south 
+ to southwesterly 15 to 25 km/h becoming light in the late evening.\n\nDat
+ a: Melbourne (BOM API)\nForecast updated: 2:00 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261228@melbourne
-DTSTAMP:20261227T030057Z
+DTSTAMP:20261227T040054Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:⛅ 18°/35° Mostly sunny
@@ -34,7 +34,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261229@melbourne
-DTSTAMP:20261227T030057Z
+DTSTAMP:20261227T040054Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:💨 25°/40° Becoming windy. Mostly sunny
@@ -46,7 +46,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261230@melbourne
-DTSTAMP:20261227T030057Z
+DTSTAMP:20261227T040054Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:🌧️ 17°/21° Shower or two
@@ -59,7 +59,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261231@melbourne
-DTSTAMP:20261227T030057Z
+DTSTAMP:20261227T040054Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:🌧️ 14°/19° Shower or two
@@ -72,7 +72,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20270101@melbourne
-DTSTAMP:20261227T030057Z
+DTSTAMP:20261227T040054Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:☁️ 14°/20° Cloudy
@@ -84,7 +84,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20270102@melbourne
-DTSTAMP:20261227T030057Z
+DTSTAMP:20261227T040054Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:☀️ 14°/24° Sunny
