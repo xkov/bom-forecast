@@ -8,19 +8,19 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:bom-forecast-20261228@anglesea
-DTSTAMP:20261227T160053Z
+DTSTAMP:20261227T170057Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:⛅ 15°/29° Partly cloudy
 DESCRIPTION:Chance of rain: 9%\nThe chance of fog in the early morning. Su
  nny afternoon. Light winds becoming northeast to southeasterly 15 to 25 k
- m/h in the morning.\n\nData: Anglesea (BOM API)\nForecast updated: 2:19 a
+ m/h in the morning.\n\nData: Anglesea (BOM API)\nForecast updated: 3:59 a
  m AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261229@anglesea
-DTSTAMP:20261227T160053Z
+DTSTAMP:20261227T170057Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:💨 19°/39° Afternoon cool change. Windy
@@ -29,12 +29,12 @@ DESCRIPTION:Chance of rain: 13%\n10% chance of at least 0.2 mm\nMostly sun
  e afternoon and evening\, possibly severe with damaging winds. Damaging w
  inds possible on the surf coast. Winds northerly 20 to 30 km/h increasing
   to 35 to 50 km/h in the morning then turning westerly 35 to 55 km/h in t
- he evening.\n\nData: Anglesea (BOM API)\nForecast updated: 2:19 am AEDT
+ he evening.\n\nData: Anglesea (BOM API)\nForecast updated: 3:59 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261230@anglesea
-DTSTAMP:20261227T160053Z
+DTSTAMP:20261227T170057Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:🌧️ 14°/21° Shower or two
@@ -42,53 +42,53 @@ DESCRIPTION:Chance of rain: 53%\n50% chance of at least 0.3 mm\n25% chance
   of at least 1.4 mm\n10% chance of at least 3.7 mm\nCloudy. Medium chance
   of showers\, most likely in the morning and afternoon. Winds westerly 25
   to 35 km/h turning southwesterly during the afternoon.\n\nData: Anglesea
-  (BOM API)\nForecast updated: 2:19 am AEDT
+  (BOM API)\nForecast updated: 3:59 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261231@anglesea
-DTSTAMP:20261227T160053Z
+DTSTAMP:20261227T170057Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-SUMMARY:🌧️ 12°/18° Possible shower
+SUMMARY:🌧️ 12°/18° Shower or two
 DESCRIPTION:Chance of rain: 44%\n25% chance of at least 1.1 mm\n10% chance
   of at least 3.6 mm\nCloudy. Medium chance of showers\, most likely in th
  e morning and afternoon. Winds south to southwesterly 20 to 30 km/h.\n\nD
- ata: Anglesea (BOM API)\nForecast updated: 2:19 am AEDT
+ ata: Anglesea (BOM API)\nForecast updated: 3:59 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20270101@anglesea
-DTSTAMP:20261227T160053Z
+DTSTAMP:20261227T170057Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:☁️ 12°/20° Cloudy
 DESCRIPTION:Chance of rain: 16%\n10% chance of at least 0.4 mm\nCloudy. Sl
  ight chance of a shower. Winds southwesterly 15 to 25 km/h tending southe
- rly during the day.\n\nData: Anglesea (BOM API)\nForecast updated: 2:19 a
+ rly during the day.\n\nData: Anglesea (BOM API)\nForecast updated: 3:59 a
  m AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20270102@anglesea
-DTSTAMP:20261227T160053Z
+DTSTAMP:20261227T170057Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:⛅ 11°/23° Partly cloudy
 DESCRIPTION:Chance of rain: 11%\n10% chance of at least 0.3 mm\nPartly clo
  udy. Light winds becoming southerly 15 to 25 km/h during the day.\n\nData
- : Anglesea (BOM API)\nForecast updated: 2:19 am AEDT
+ : Anglesea (BOM API)\nForecast updated: 3:59 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20270103@anglesea
-DTSTAMP:20261227T160053Z
+DTSTAMP:20261227T170057Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:⛅ 12°/22° Partly cloudy
 DESCRIPTION:Chance of rain: 16%\n10% chance of at least 0.4 mm\nPartly clo
  udy. Light winds becoming south to southwesterly 15 to 25 km/h during the
-  morning.\n\nData: Anglesea (BOM API)\nForecast updated: 2:19 am AEDT
+  morning.\n\nData: Anglesea (BOM API)\nForecast updated: 3:59 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
