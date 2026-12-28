@@ -8,17 +8,17 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:bom-forecast-20261228@anglesea
-DTSTAMP:20261228T020051Z
+DTSTAMP:20261228T030054Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:⛅ 15°/29° Mostly sunny
 DESCRIPTION:Chance of rain: 9%\nSunny. Winds east to southeasterly 15 to 2
- 5 km/h.\n\nData: Anglesea (BOM API)\nForecast updated: 12:21 pm AEDT
+ 5 km/h.\n\nData: Anglesea (BOM API)\nForecast updated: 1:32 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261229@anglesea
-DTSTAMP:20261228T020051Z
+DTSTAMP:20261228T030054Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:💨 19°/39° Afternoon cool change. Windy
@@ -27,12 +27,12 @@ DESCRIPTION:Chance of rain: 13%\n10% chance of at least 0.2 mm\nMostly sun
  e afternoon and evening\, possibly severe with damaging winds. Damaging w
  inds possible on the surf coast. Winds northerly 20 to 30 km/h increasing
   to 35 to 50 km/h in the morning then turning westerly 35 to 55 km/h in t
- he evening.\n\nData: Anglesea (BOM API)\nForecast updated: 12:21 pm AEDT
+ he evening.\n\nData: Anglesea (BOM API)\nForecast updated: 1:32 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261230@anglesea
-DTSTAMP:20261228T020051Z
+DTSTAMP:20261228T030054Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:🌧️ 14°/20° Shower or two
@@ -40,53 +40,53 @@ DESCRIPTION:Chance of rain: 56%\n50% chance of at least 0.4 mm\n25% chance
   of at least 1.5 mm\n10% chance of at least 3.9 mm\nCloudy. Medium chance
   of showers\, most likely in the morning and afternoon. Winds westerly 25
   to 35 km/h turning southwesterly during the afternoon.\n\nData: Anglesea
-  (BOM API)\nForecast updated: 12:21 pm AEDT
+  (BOM API)\nForecast updated: 1:32 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261231@anglesea
-DTSTAMP:20261228T020051Z
+DTSTAMP:20261228T030054Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:🌧️ 11°/18° Possible shower
 DESCRIPTION:Chance of rain: 41%\n25% chance of at least 0.9 mm\n10% chance
   of at least 3.2 mm\nCloudy. Medium chance of showers\, most likely in th
  e morning and afternoon. Winds south to southwesterly 20 to 30 km/h.\n\nD
- ata: Anglesea (BOM API)\nForecast updated: 12:21 pm AEDT
+ ata: Anglesea (BOM API)\nForecast updated: 1:32 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20270101@anglesea
-DTSTAMP:20261228T020051Z
+DTSTAMP:20261228T030054Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:☁️ 12°/20° Cloudy
 DESCRIPTION:Chance of rain: 17%\n10% chance of at least 0.5 mm\nCloudy. Wi
  nds southwesterly 15 to 25 km/h turning southerly during the day.\n\nData
- : Anglesea (BOM API)\nForecast updated: 12:21 pm AEDT
+ : Anglesea (BOM API)\nForecast updated: 1:32 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20270102@anglesea
-DTSTAMP:20261228T020051Z
+DTSTAMP:20261228T030054Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:☁️ 11°/22° Partly cloudy
 DESCRIPTION:Chance of rain: 15%\n10% chance of at least 0.4 mm\nPartly clo
  udy. Winds westerly 15 to 20 km/h turning southerly 15 to 25 km/h during 
- the day.\n\nData: Anglesea (BOM API)\nForecast updated: 12:21 pm AEDT
+ the day.\n\nData: Anglesea (BOM API)\nForecast updated: 1:32 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20270103@anglesea
-DTSTAMP:20261228T020051Z
+DTSTAMP:20261228T030054Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:☁️ 12°/22° Cloudy
 DESCRIPTION:Chance of rain: 17%\n10% chance of at least 0.4 mm\nPartly clo
  udy. Slight chance of a shower. Light winds becoming south to southwester
  ly 15 to 25 km/h during the morning.\n\nData: Anglesea (BOM API)\nForecas
- t updated: 12:21 pm AEDT
+ t updated: 1:32 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
