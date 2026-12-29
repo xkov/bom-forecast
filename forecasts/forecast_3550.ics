@@ -8,90 +8,87 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:bom-forecast-20261229@bendigo
-DTSTAMP:20261229T080056Z
+DTSTAMP:20261229T110057Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
-SUMMARY:💨 13°/41° Windy. Mostly clear
-DESCRIPTION:Chance of rain: 8%\nMostly clear. The chance of raised dust in
-  the late afternoon and evening. Winds northwesterly 35 to 45 km/h turnin
- g southwesterly 30 to 45 km/h in the evening.\n\nData: Bendigo (BOM API)\
- nForecast updated: 6:37 pm AEDT
+SUMMARY:💨 13°/41° Clear
+DESCRIPTION:Chance of rain: 8%\nClear. Winds southwesterly 25 to 30 km/h.\
+ n\nData: Bendigo (BOM API)\nForecast updated: 9:35 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261230@bendigo
-DTSTAMP:20261229T080056Z
+DTSTAMP:20261229T110057Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:☁️ 13°/23° Cloudy
 DESCRIPTION:Chance of rain: 11%\n10% chance of at least 0.2 mm\nCloudy. Wi
  nds southwesterly 15 to 25 km/h tending southerly 15 to 20 km/h in the ev
  ening then becoming light in the late evening.\n\nData: Bendigo (BOM API)
- \nForecast updated: 6:37 pm AEDT
+ \nForecast updated: 9:35 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20261231@bendigo
-DTSTAMP:20261229T080056Z
+DTSTAMP:20261229T110057Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:☁️ 10°/20° Cloudy
 DESCRIPTION:Chance of rain: 7%\nCloudy. Light winds becoming southerly 15 
  to 25 km/h in the middle of the day then becoming light in the late eveni
- ng.\n\nData: Bendigo (BOM API)\nForecast updated: 6:37 pm AEDT
+ ng.\n\nData: Bendigo (BOM API)\nForecast updated: 9:35 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20270101@bendigo
-DTSTAMP:20261229T080056Z
+DTSTAMP:20261229T110057Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:☁️ 8°/24° Partly cloudy
-DESCRIPTION:Chance of rain: 1%\nPartly cloudy. Light winds becoming south 
- to southwesterly 15 to 20 km/h during the day then becoming light during 
- the evening.\n\nData: Bendigo (BOM API)\nForecast updated: 6:37 pm AEDT
+DESCRIPTION:Chance of rain: 1%\nPartly cloudy. Light winds becoming southe
+ rly 15 to 20 km/h during the morning then becoming light during the eveni
+ ng.\n\nData: Bendigo (BOM API)\nForecast updated: 9:35 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20270102@bendigo
-DTSTAMP:20261229T080056Z
+DTSTAMP:20261229T110057Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:☀️ 10°/28° Sunny
 DESCRIPTION:Chance of rain: 0%\nSunny. Light winds.\n\nData: Bendigo (BOM 
- API)\nForecast updated: 6:37 pm AEDT
+ API)\nForecast updated: 9:35 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20270103@bendigo
-DTSTAMP:20261229T080056Z
+DTSTAMP:20261229T110057Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:☀️ 11°/29° Sunny
 DESCRIPTION:Chance of rain: 0%\nSunny. Light winds becoming southwesterly 
- 15 to 20 km/h later.\n\nData: Bendigo (BOM API)\nForecast updated: 6:37 p
- m AEDT
+ 15 to 20 km/h during the day.\n\nData: Bendigo (BOM API)\nForecast update
+ d: 9:35 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20270104@bendigo
-DTSTAMP:20261229T080056Z
+DTSTAMP:20261229T110057Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:⛅ 12°/31° Sunny
 DESCRIPTION:Chance of rain: 1%\nSunny. Light winds.\n\nData: Bendigo (BOM 
- API)\nForecast updated: 6:37 pm AEDT
+ API)\nForecast updated: 9:35 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20270105@bendigo
-DTSTAMP:20261229T080056Z
+DTSTAMP:20261229T110057Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:☀️ 13°/37° Sunny
-DESCRIPTION:Chance of rain: 1%\nSunny. Light winds becoming northwesterly 
- 15 to 20 km/h during the day.\n\nData: Bendigo (BOM API)\nForecast update
- d: 6:37 pm AEDT
+DESCRIPTION:Chance of rain: 1%\nSunny. Light winds.\n\nData: Bendigo (BOM 
+ API)\nForecast updated: 9:35 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
