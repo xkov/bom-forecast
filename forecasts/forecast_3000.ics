@@ -8,19 +8,19 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:bom-forecast-20261231@melbourne
-DTSTAMP:20261230T130054Z
+DTSTAMP:20261230T160101Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:🌧️ 13°/19° Possible shower
 DESCRIPTION:Chance of rain: 38%\n25% chance of at least 0.8 mm\n10% chance
   of at least 2.6 mm\nCloudy. Medium chance of showers\, most likely in th
  e morning and afternoon. Winds south to southwesterly 25 to 35 km/h.\n\nD
- ata: Melbourne (BOM API)\nForecast updated: Wed 30 Dec\, 10:26 pm AEDT
+ ata: Melbourne (BOM API)\nForecast updated: 2:00 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20270101@melbourne
-DTSTAMP:20261230T130054Z
+DTSTAMP:20261230T160101Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:☁️ 14°/22° Partly cloudy
@@ -28,65 +28,64 @@ DESCRIPTION:Chance of rain: 23%\n25% chance of at least 0.1 mm\n10% chance
   of at least 0.9 mm\nCloudy. Slight chance of a shower in the morning and
   early afternoon. Winds southwesterly 15 to 25 km/h turning southerly in 
  the late morning and early afternoon.\n\nData: Melbourne (BOM API)\nForec
- ast updated: Wed 30 Dec\, 10:26 pm AEDT
+ ast updated: 2:00 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20270102@melbourne
-DTSTAMP:20261230T130054Z
+DTSTAMP:20261230T160101Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:⛅ 15°/26° Partly cloudy
 DESCRIPTION:Chance of rain: 5%\nPartly cloudy. The chance of morning fog i
  n the northwest suburbs. Light winds becoming south to southwesterly 15 t
  o 25 km/h during the afternoon then becoming light during the evening.\n\
- nData: Melbourne (BOM API)\nForecast updated: Wed 30 Dec\, 10:26 pm AEDT
+ nData: Melbourne (BOM API)\nForecast updated: 2:00 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20270103@melbourne
-DTSTAMP:20261230T130054Z
+DTSTAMP:20261230T160101Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:⛅ 16°/25° Partly cloudy
 DESCRIPTION:Chance of rain: 3%\nPartly cloudy. Light winds becoming southe
  rly 15 to 25 km/h during the afternoon then becoming light during the eve
- ning.\n\nData: Melbourne (BOM API)\nForecast updated: Wed 30 Dec\, 10:26 
- pm AEDT
+ ning.\n\nData: Melbourne (BOM API)\nForecast updated: 2:00 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20270104@melbourne
-DTSTAMP:20261230T130054Z
+DTSTAMP:20261230T160101Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:⛅ 16°/25° Partly cloudy
 DESCRIPTION:Chance of rain: 5%\nPartly cloudy. Light winds becoming southe
  rly 15 to 25 km/h during the day.\n\nData: Melbourne (BOM API)\nForecast 
- updated: Wed 30 Dec\, 10:26 pm AEDT
+ updated: 2:00 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20270105@melbourne
-DTSTAMP:20261230T130054Z
+DTSTAMP:20261230T160101Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:⛅ 16°/34° Mostly sunny
 DESCRIPTION:Chance of rain: 3%\nPartly cloudy. Light winds becoming southe
  ast to southwesterly 15 to 20 km/h during the day.\n\nData: Melbourne (BO
- M API)\nForecast updated: Wed 30 Dec\, 10:26 pm AEDT
+ M API)\nForecast updated: 2:00 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20270106@melbourne
-DTSTAMP:20261230T130054Z
+DTSTAMP:20261230T160101Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:⛅ 22°/35° Mostly sunny
 DESCRIPTION:Chance of rain: 11%\n10% chance of at least 0.3 mm\nMostly sun
  ny. Winds north to northwesterly 20 to 30 km/h shifting south to southwes
- terly during the day.\n\nData: Melbourne (BOM API)\nForecast updated: Wed
-  30 Dec\, 10:26 pm AEDT
+ terly during the day.\n\nData: Melbourne (BOM API)\nForecast updated: 2:0
+ 0 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
