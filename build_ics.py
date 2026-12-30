@@ -25,6 +25,7 @@ LOCATIONS = [
     ("Bendigo", "VIC", "3550", None),
     ("Anglesea", "VIC", "3230", None),
     ("Melbourne", "VIC", "3000", "Melbourne"),
+    ("Glen Huntly", "VIC", "3163", "Melbourne"),
 ]
 OUT_DIR = "forecasts"
 SUBURB = STATE = FALLBACK_TOWN = None  # set for each location by main()
