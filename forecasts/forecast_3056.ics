@@ -8,85 +8,83 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:bom-forecast-20261231@brunswick
-DTSTAMP:20261230T130052Z
+DTSTAMP:20261230T150057Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:🌧️ 12°/19° Possible shower
 DESCRIPTION:Chance of rain: 39%\n25% chance of at least 0.8 mm\n10% chance
   of at least 2.8 mm\nCloudy. Medium chance of showers\, most likely in th
  e morning and afternoon. Winds south to southwesterly 25 to 35 km/h.\n\nD
- ata: Brunswick (BOM API)\nForecast updated: Wed 30 Dec\, 10:26 pm AEDT
+ ata: Brunswick (BOM API)\nForecast updated: 2:00 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20270101@brunswick
-DTSTAMP:20261230T130052Z
+DTSTAMP:20261230T150057Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:☁️ 12°/22° Partly cloudy
 DESCRIPTION:Chance of rain: 22%\n10% chance of at least 0.8 mm\nCloudy. Sl
  ight chance of a shower in the morning and early afternoon. Winds southwe
  sterly 15 to 25 km/h turning southerly in the late morning and early afte
- rnoon.\n\nData: Brunswick (BOM API)\nForecast updated: Wed 30 Dec\, 10:26
-  pm AEDT
+ rnoon.\n\nData: Brunswick (BOM API)\nForecast updated: 2:00 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20270102@brunswick
-DTSTAMP:20261230T130052Z
+DTSTAMP:20261230T150057Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:⛅ 13°/28° Partly cloudy
 DESCRIPTION:Chance of rain: 4%\nPartly cloudy. The chance of morning fog i
  n the northwest suburbs. Light winds becoming south to southwesterly 15 t
  o 25 km/h during the afternoon then becoming light during the evening.\n\
- nData: Brunswick (BOM API)\nForecast updated: Wed 30 Dec\, 10:26 pm AEDT
+ nData: Brunswick (BOM API)\nForecast updated: 2:00 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20270103@brunswick
-DTSTAMP:20261230T130052Z
+DTSTAMP:20261230T150057Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:⛅ 15°/26° Partly cloudy
 DESCRIPTION:Chance of rain: 3%\nPartly cloudy. Light winds becoming southe
  rly 15 to 25 km/h during the afternoon then becoming light during the eve
- ning.\n\nData: Brunswick (BOM API)\nForecast updated: Wed 30 Dec\, 10:26 
- pm AEDT
+ ning.\n\nData: Brunswick (BOM API)\nForecast updated: 2:00 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20270104@brunswick
-DTSTAMP:20261230T130052Z
+DTSTAMP:20261230T150057Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:⛅ 14°/26° Partly cloudy
 DESCRIPTION:Chance of rain: 4%\nPartly cloudy. Light winds becoming southe
  rly 15 to 25 km/h during the day.\n\nData: Brunswick (BOM API)\nForecast 
- updated: Wed 30 Dec\, 10:26 pm AEDT
+ updated: 2:00 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20270105@brunswick
-DTSTAMP:20261230T130052Z
+DTSTAMP:20261230T150057Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:⛅ 15°/36° Mostly sunny
 DESCRIPTION:Chance of rain: 2%\nPartly cloudy. Light winds becoming southe
  ast to southwesterly 15 to 20 km/h during the day.\n\nData: Brunswick (BO
- M API)\nForecast updated: Wed 30 Dec\, 10:26 pm AEDT
+ M API)\nForecast updated: 2:00 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20270106@brunswick
-DTSTAMP:20261230T130052Z
+DTSTAMP:20261230T150057Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:⛅ 21°/37° Mostly sunny
 DESCRIPTION:Chance of rain: 12%\n10% chance of at least 0.3 mm\nMostly sun
  ny. Winds north to northwesterly 20 to 30 km/h shifting south to southwes
- terly during the day.\n\nData: Brunswick (BOM API)\nForecast updated: Wed
-  30 Dec\, 10:26 pm AEDT
+ terly during the day.\n\nData: Brunswick (BOM API)\nForecast updated: 2:0
+ 0 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
