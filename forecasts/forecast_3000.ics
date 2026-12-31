@@ -8,32 +8,33 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:bom-forecast-20270101@melbourne
-DTSTAMP:20261231T160113Z
+DTSTAMP:20261231T172007Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:☁️ 12°/22° Partly cloudy
 DESCRIPTION:Chance of rain: 24%\n25% chance of at least 0.1 mm\n10% chance
   of at least 1 mm\nCloudy. Slight chance of a shower in the morning and e
- arly afternoon. Winds west to southwesterly 15 to 25 km/h turning south t
- o southeasterly 15 to 20 km/h in the afternoon.\n\nData: Melbourne (BOM A
- PI)\nForecast updated: 2:00 am AEDT
+ arly afternoon. Winds west to southwesterly 15 to 20 km/h turning south t
+ o southeasterly in the afternoon.\n\nData: Melbourne (BOM API)\nForecast 
+ updated: 2:00 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20270102@melbourne
-DTSTAMP:20261231T160113Z
+DTSTAMP:20261231T172007Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:⛅ 14°/26° Partly cloudy
-DESCRIPTION:Chance of rain: 4%\nMostly sunny. Light winds becoming west to
-  southwesterly 15 to 20 km/h in the early afternoon then tending southeas
- t to southwesterly 15 to 25 km/h in the late afternoon.\n\nData: Melbourn
- e (BOM API)\nForecast updated: 2:00 am AEDT
+DESCRIPTION:Chance of rain: 4%\nPartly cloudy. The chance of fog in the no
+ rthwest suburbs in the early morning. Light winds becoming west to southw
+ esterly 15 to 20 km/h in the early afternoon then tending southeast to so
+ uthwesterly 15 to 25 km/h in the late afternoon.\n\nData: Melbourne (BOM 
+ API)\nForecast updated: 2:00 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20270103@melbourne
-DTSTAMP:20261231T160113Z
+DTSTAMP:20261231T172007Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:⛅ 15°/24° Partly cloudy
@@ -45,7 +46,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20270104@melbourne
-DTSTAMP:20261231T160113Z
+DTSTAMP:20261231T172007Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:⛅ 16°/25° Partly cloudy
@@ -57,7 +58,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20270105@melbourne
-DTSTAMP:20261231T160113Z
+DTSTAMP:20261231T172007Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:☀️ 15°/33° Sunny
@@ -68,7 +69,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20270106@melbourne
-DTSTAMP:20261231T160113Z
+DTSTAMP:20261231T172007Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:☀️ 23°/36° Sunny
@@ -79,7 +80,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20270107@melbourne
-DTSTAMP:20261231T160113Z
+DTSTAMP:20261231T172007Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:⛅ 17°/24° Partly cloudy

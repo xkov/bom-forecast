@@ -8,32 +8,33 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:bom-forecast-20270101@glen-huntly
-DTSTAMP:20261231T160114Z
+DTSTAMP:20261231T172009Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:☁️ 13°/23° Partly cloudy
 DESCRIPTION:Chance of rain: 28%\n25% chance of at least 0.3 mm\n10% chance
   of at least 1.4 mm\nCloudy. Slight chance of a shower in the morning and
-  early afternoon. Winds west to southwesterly 15 to 25 km/h turning south
-  to southeasterly 15 to 20 km/h in the afternoon.\n\nData: Glen Huntly (B
- OM API)\nForecast updated: 2:00 am AEDT
+  early afternoon. Winds west to southwesterly 15 to 20 km/h turning south
+  to southeasterly in the afternoon.\n\nData: Glen Huntly (BOM API)\nForec
+ ast updated: 2:00 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20270102@glen-huntly
-DTSTAMP:20261231T160114Z
+DTSTAMP:20261231T172009Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:⛅ 14°/27° Partly cloudy
-DESCRIPTION:Chance of rain: 5%\nMostly sunny. Light winds becoming west to
-  southwesterly 15 to 20 km/h in the early afternoon then tending southeas
- t to southwesterly 15 to 25 km/h in the late afternoon.\n\nData: Glen Hun
- tly (BOM API)\nForecast updated: 2:00 am AEDT
+DESCRIPTION:Chance of rain: 5%\nPartly cloudy. The chance of fog in the no
+ rthwest suburbs in the early morning. Light winds becoming west to southw
+ esterly 15 to 20 km/h in the early afternoon then tending southeast to so
+ uthwesterly 15 to 25 km/h in the late afternoon.\n\nData: Glen Huntly (BO
+ M API)\nForecast updated: 2:00 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20270103@glen-huntly
-DTSTAMP:20261231T160114Z
+DTSTAMP:20261231T172009Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:⛅ 15°/25° Partly cloudy
@@ -45,7 +46,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20270104@glen-huntly
-DTSTAMP:20261231T160114Z
+DTSTAMP:20261231T172009Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:⛅ 15°/26° Partly cloudy
@@ -57,7 +58,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20270105@glen-huntly
-DTSTAMP:20261231T160114Z
+DTSTAMP:20261231T172009Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:☀️ 15°/34° Sunny
@@ -68,7 +69,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20270106@glen-huntly
-DTSTAMP:20261231T160114Z
+DTSTAMP:20261231T172009Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:☀️ 22°/35° Sunny
@@ -79,7 +80,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20270107@glen-huntly
-DTSTAMP:20261231T160114Z
+DTSTAMP:20261231T172009Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:⛅ 16°/25° Partly cloudy

@@ -8,32 +8,32 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:bom-forecast-20270101@brunswick
-DTSTAMP:20261231T160108Z
+DTSTAMP:20261231T172002Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:☁️ 11°/22° Partly cloudy
 DESCRIPTION:Chance of rain: 23%\n10% chance of at least 0.8 mm\nCloudy. Sl
  ight chance of a shower in the morning and early afternoon. Winds west to
-  southwesterly 15 to 25 km/h turning south to southeasterly 15 to 20 km/h
-  in the afternoon.\n\nData: Brunswick (BOM API)\nForecast updated: 2:00 a
- m AEDT
+  southwesterly 15 to 20 km/h turning south to southeasterly in the aftern
+ oon.\n\nData: Brunswick (BOM API)\nForecast updated: 2:00 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20270102@brunswick
-DTSTAMP:20261231T160108Z
+DTSTAMP:20261231T172002Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:⛅ 13°/28° Partly cloudy
-DESCRIPTION:Chance of rain: 4%\nMostly sunny. Light winds becoming west to
-  southwesterly 15 to 20 km/h in the early afternoon then tending southeas
- t to southwesterly 15 to 25 km/h in the late afternoon.\n\nData: Brunswic
- k (BOM API)\nForecast updated: 2:00 am AEDT
+DESCRIPTION:Chance of rain: 4%\nPartly cloudy. The chance of fog in the no
+ rthwest suburbs in the early morning. Light winds becoming west to southw
+ esterly 15 to 20 km/h in the early afternoon then tending southeast to so
+ uthwesterly 15 to 25 km/h in the late afternoon.\n\nData: Brunswick (BOM 
+ API)\nForecast updated: 2:00 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20270103@brunswick
-DTSTAMP:20261231T160108Z
+DTSTAMP:20261231T172002Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:⛅ 14°/26° Partly cloudy
@@ -45,7 +45,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20270104@brunswick
-DTSTAMP:20261231T160108Z
+DTSTAMP:20261231T172002Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:⛅ 14°/26° Partly cloudy
@@ -57,7 +57,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20270105@brunswick
-DTSTAMP:20261231T160108Z
+DTSTAMP:20261231T172002Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:☀️ 14°/34° Sunny
@@ -68,7 +68,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20270106@brunswick
-DTSTAMP:20261231T160108Z
+DTSTAMP:20261231T172002Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:☀️ 22°/37° Sunny
@@ -79,7 +79,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20270107@brunswick
-DTSTAMP:20261231T160108Z
+DTSTAMP:20261231T172002Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:⛅ 16°/25° Partly cloudy
