@@ -8,19 +8,19 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:bom-forecast-20261231@glen-huntly
-DTSTAMP:20261230T234514Z
+DTSTAMP:20261231T000103Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-SUMMARY:☁️ 13°/19° Possible shower
+SUMMARY:🌧️ 13°/19° Possible shower
 DESCRIPTION:Chance of rain: 36%\n25% chance of at least 0.6 mm\n10% chance
   of at least 2.3 mm\nCloudy. Medium chance of showers\, becoming less lik
  ely in the late afternoon and evening. Winds south to southwesterly 25 to
-  35 km/h.\n\nData: Glen Huntly (BOM API)\nForecast updated: 10:19 am AEDT
+  35 km/h.\n\nData: Glen Huntly (BOM API)\nForecast updated: 11:00 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20270101@glen-huntly
-DTSTAMP:20261230T234514Z
+DTSTAMP:20261231T000103Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:☁️ 13°/23° Cloudy
@@ -28,65 +28,65 @@ DESCRIPTION:Chance of rain: 29%\n25% chance of at least 0.3 mm\n10% chance
   of at least 1.4 mm\nCloudy. Slight chance of a shower in the morning and
   early afternoon. Winds southwesterly 15 to 25 km/h tending southerly in 
  the middle of the day then becoming light in the late evening.\n\nData: G
- len Huntly (BOM API)\nForecast updated: 10:19 am AEDT
+ len Huntly (BOM API)\nForecast updated: 11:00 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20270102@glen-huntly
-DTSTAMP:20261230T234514Z
+DTSTAMP:20261231T000103Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:⛅ 14°/27° Partly cloudy
 DESCRIPTION:Chance of rain: 4%\nMostly sunny. Light winds becoming west to
   southwesterly 15 to 20 km/h during the day then turning southerly 15 to 
  25 km/h during the afternoon.\n\nData: Glen Huntly (BOM API)\nForecast up
- dated: 10:19 am AEDT
+ dated: 11:00 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20270103@glen-huntly
-DTSTAMP:20261230T234514Z
+DTSTAMP:20261231T000103Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:⛅ 15°/25° Partly cloudy
 DESCRIPTION:Chance of rain: 4%\nPartly cloudy. The chance of morning fog a
  bout the nearby hills. Light winds becoming south to southwesterly 15 to 
  25 km/h during the day then becoming light during the evening.\n\nData: G
- len Huntly (BOM API)\nForecast updated: 10:19 am AEDT
+ len Huntly (BOM API)\nForecast updated: 11:00 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20270104@glen-huntly
-DTSTAMP:20261230T234514Z
+DTSTAMP:20261231T000103Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:⛅ 15°/26° Partly cloudy
 DESCRIPTION:Chance of rain: 5%\nPartly cloudy. The chance of morning fog a
  bout the nearby hills. Light winds becoming southerly 15 to 25 km/h durin
- g the day.\n\nData: Glen Huntly (BOM API)\nForecast updated: 10:19 am AED
+ g the day.\n\nData: Glen Huntly (BOM API)\nForecast updated: 11:00 am AED
  T
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20270105@glen-huntly
-DTSTAMP:20261230T234514Z
+DTSTAMP:20261231T000103Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:⛅ 15°/33° Mostly sunny
 DESCRIPTION:Chance of rain: 1%\nMostly sunny. Light winds becoming southea
  st to southwesterly 15 to 20 km/h during the day.\n\nData: Glen Huntly (B
- OM API)\nForecast updated: 10:19 am AEDT
+ OM API)\nForecast updated: 11:00 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20270106@glen-huntly
-DTSTAMP:20261230T234514Z
+DTSTAMP:20261231T000103Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:⛅ 23°/35° Sunny
 DESCRIPTION:Chance of rain: 9%\nSunny. Winds north to northwesterly 15 to 
  25 km/h shifting southerly 20 to 30 km/h during the day.\n\nData: Glen Hu
- ntly (BOM API)\nForecast updated: 10:19 am AEDT
+ ntly (BOM API)\nForecast updated: 11:00 am AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
