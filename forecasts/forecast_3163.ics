@@ -7,19 +7,8 @@ X-WR-TIMEZONE:Australia/Melbourne
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:bom-forecast-20270101@glen-huntly
-DTSTAMP:20270101T120109Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-SUMMARY:⛅ 14°/23° Mostly clear
-DESCRIPTION:Chance of rain: 28%\n25% chance of at least 0.3 mm\n10% chance
-  of at least 1.4 mm\nClear. Light winds.\n\nData: Glen Huntly (BOM API)\n
- Forecast updated: 10:26 pm AEDT
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:bom-forecast-20270102@glen-huntly
-DTSTAMP:20270101T120109Z
+DTSTAMP:20270101T130050Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:⛅ 14°/25° Partly cloudy
@@ -27,12 +16,12 @@ DESCRIPTION:Chance of rain: 6%\nPartly cloudy. The chance of fog about the
   nearby hills in the early morning. Light winds becoming west to southwes
  terly 15 to 20 km/h in the early afternoon then tending southeast to sout
  hwesterly 15 to 25 km/h in the late afternoon.\n\nData: Glen Huntly (BOM 
- API)\nForecast updated: 10:26 pm AEDT
+ API)\nForecast updated: Fri 1 Jan\, 10:26 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20270103@glen-huntly
-DTSTAMP:20270101T120109Z
+DTSTAMP:20270101T130050Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:⛅ 15°/25° Mostly sunny
@@ -40,63 +29,64 @@ DESCRIPTION:Chance of rain: 5%\nPartly cloudy. The chance of fog about the
   nearby hills in the early morning. Light winds becoming south to southwe
  sterly 15 to 25 km/h in the early afternoon then tending south to southea
  sterly 15 to 20 km/h in the late evening.\n\nData: Glen Huntly (BOM API)\
- nForecast updated: 10:26 pm AEDT
+ nForecast updated: Fri 1 Jan\, 10:26 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20270104@glen-huntly
-DTSTAMP:20270101T120109Z
+DTSTAMP:20270101T130050Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:⛅ 15°/25° Partly cloudy
 DESCRIPTION:Chance of rain: 8%\nPartly cloudy. The chance of morning fog a
  bout the nearby hills. Light winds becoming southerly 15 to 25 km/h durin
  g the afternoon then becoming light during the evening.\n\nData: Glen Hun
- tly (BOM API)\nForecast updated: 10:26 pm AEDT
+ tly (BOM API)\nForecast updated: Fri 1 Jan\, 10:26 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20270105@glen-huntly
-DTSTAMP:20270101T120109Z
+DTSTAMP:20270101T130050Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:⛅ 14°/31° Mostly sunny
 DESCRIPTION:Chance of rain: 2%\nThe chance of morning fog. Sunny day. Ligh
  t winds becoming south to southeasterly 15 to 20 km/h during the afternoo
  n then becoming light during the evening.\n\nData: Glen Huntly (BOM API)\
- nForecast updated: 10:26 pm AEDT
+ nForecast updated: Fri 1 Jan\, 10:26 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20270106@glen-huntly
-DTSTAMP:20270101T120109Z
+DTSTAMP:20270101T130050Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:☀️ 21°/34° Sunny
 DESCRIPTION:Chance of rain: 7%\nSunny. Winds north to northwesterly 15 to 
  25 km/h shifting southerly 20 to 30 km/h during the day.\n\nData: Glen Hu
- ntly (BOM API)\nForecast updated: 10:26 pm AEDT
+ ntly (BOM API)\nForecast updated: Fri 1 Jan\, 10:26 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20270107@glen-huntly
-DTSTAMP:20270101T120109Z
+DTSTAMP:20270101T130050Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:☁️ 16°/25° Partly cloudy
 DESCRIPTION:Chance of rain: 5%\nPartly cloudy. Winds southerly 15 to 25 km
- /h.\n\nData: Glen Huntly (BOM API)\nForecast updated: 10:26 pm AEDT
+ /h.\n\nData: Glen Huntly (BOM API)\nForecast updated: Fri 1 Jan\, 10:26 p
+ m AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20270108@glen-huntly
-DTSTAMP:20270101T120109Z
+DTSTAMP:20270101T130050Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:☀️ 14°/32° Sunny
 DESCRIPTION:Chance of rain: 2%\nSunny. Light winds becoming south to south
  westerly 15 to 25 km/h during the day.\n\nData: Glen Huntly (BOM API)\nFo
- recast updated: 10:26 pm AEDT
+ recast updated: Fri 1 Jan\, 10:26 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
