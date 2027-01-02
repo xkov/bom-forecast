@@ -7,92 +7,85 @@ X-WR-TIMEZONE:Australia/Melbourne
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:bom-forecast-20270102@glen-huntly
-DTSTAMP:20270102T120050Z
-DTSTART;VALUE=DATE:20270102
-DTEND;VALUE=DATE:20270103
-SUMMARY:⛅ 14°/25° Mostly clear
-DESCRIPTION:Chance of rain: 6%\nMostly clear. Light winds.\n\nData: Glen H
- untly (BOM API)\nForecast updated: 10:40 pm AEDT
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:bom-forecast-20270103@glen-huntly
-DTSTAMP:20270102T120050Z
+DTSTAMP:20270102T130052Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:⛅ 14°/24° Partly cloudy
 DESCRIPTION:Chance of rain: 4%\nPartly cloudy. The chance of fog about the
   nearby hills in the early morning. Light winds becoming southerly 15 to 
  25 km/h in the early afternoon then becoming light in the late evening.\n
- \nData: Glen Huntly (BOM API)\nForecast updated: 10:40 pm AEDT
+ \nData: Glen Huntly (BOM API)\nForecast updated: Sat 2 Jan\, 10:40 pm AED
+ T
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20270104@glen-huntly
-DTSTAMP:20270102T120050Z
+DTSTAMP:20270102T130052Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:☁️ 15°/25° Partly cloudy
 DESCRIPTION:Chance of rain: 7%\nPartly cloudy. The chance of fog about the
   nearby hills in the early morning. Light winds becoming southerly 15 to 
  25 km/h in the middle of the day then becoming light in the late evening.
- \n\nData: Glen Huntly (BOM API)\nForecast updated: 10:40 pm AEDT
+ \n\nData: Glen Huntly (BOM API)\nForecast updated: Sat 2 Jan\, 10:40 pm A
+ EDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20270105@glen-huntly
-DTSTAMP:20270102T120050Z
+DTSTAMP:20270102T130052Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:⛅ 14°/31° Mostly sunny
 DESCRIPTION:Chance of rain: 2%\nThe chance of morning fog. Sunny day. Ligh
  t winds becoming south to southeasterly 15 to 20 km/h during the afternoo
  n then becoming light during the evening.\n\nData: Glen Huntly (BOM API)\
- nForecast updated: 10:40 pm AEDT
+ nForecast updated: Sat 2 Jan\, 10:40 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20270106@glen-huntly
-DTSTAMP:20270102T120050Z
+DTSTAMP:20270102T130052Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:☀️ 20°/30° Sunny
 DESCRIPTION:Chance of rain: 5%\nSunny. Winds northerly 15 to 25 km/h shift
  ing south to southwesterly 20 to 30 km/h during the morning.\n\nData: Gle
- n Huntly (BOM API)\nForecast updated: 10:40 pm AEDT
+ n Huntly (BOM API)\nForecast updated: Sat 2 Jan\, 10:40 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20270107@glen-huntly
-DTSTAMP:20270102T120050Z
+DTSTAMP:20270102T130052Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:☁️ 15°/25° Partly cloudy
 DESCRIPTION:Chance of rain: 4%\nPartly cloudy. Winds southerly 15 to 25 km
- /h.\n\nData: Glen Huntly (BOM API)\nForecast updated: 10:40 pm AEDT
+ /h.\n\nData: Glen Huntly (BOM API)\nForecast updated: Sat 2 Jan\, 10:40 p
+ m AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20270108@glen-huntly
-DTSTAMP:20270102T120050Z
+DTSTAMP:20270102T130052Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:⛅ 14°/33° Mostly sunny
 DESCRIPTION:Chance of rain: 2%\nSunny. Light winds becoming southeast to s
  outhwesterly 15 to 20 km/h during the day.\n\nData: Glen Huntly (BOM API)
- \nForecast updated: 10:40 pm AEDT
+ \nForecast updated: Sat 2 Jan\, 10:40 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20270109@glen-huntly
-DTSTAMP:20270102T120050Z
+DTSTAMP:20270102T130052Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:⛅ 18°/26° Partly cloudy
 DESCRIPTION:Chance of rain: 13%\n10% chance of at least 0.3 mm\nPartly clo
  udy. Light winds becoming southerly 20 to 30 km/h during the morning.\n\n
- Data: Glen Huntly (BOM API)\nForecast updated: 10:40 pm AEDT
+ Data: Glen Huntly (BOM API)\nForecast updated: Sat 2 Jan\, 10:40 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
