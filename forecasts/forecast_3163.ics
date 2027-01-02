@@ -8,18 +8,18 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:bom-forecast-20270102@glen-huntly
-DTSTAMP:20270102T060048Z
+DTSTAMP:20270102T064359Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
-SUMMARY:☀️ 14°/25° Clear
+SUMMARY:⛅ 14°/25° Clear
 DESCRIPTION:Chance of rain: 6%\nClear. Winds south to southwesterly 15 to 
  25 km/h tending south to southeasterly 15 to 20 km/h in the evening.\n\nD
- ata: Glen Huntly (BOM API)\nForecast updated: 4:26 pm AEDT
+ ata: Glen Huntly (BOM API)\nForecast updated: 5:00 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20270103@glen-huntly
-DTSTAMP:20270102T060048Z
+DTSTAMP:20270102T064359Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:⛅ 14°/24° Mostly sunny
@@ -27,75 +27,75 @@ DESCRIPTION:Chance of rain: 4%\nPartly cloudy. The chance of fog about the
   nearby hills in the early morning. Light winds becoming south to southwe
  sterly 15 to 25 km/h in the early afternoon then tending south to southea
  sterly 15 to 20 km/h in the late evening.\n\nData: Glen Huntly (BOM API)\
- nForecast updated: 4:26 pm AEDT
+ nForecast updated: 5:00 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20270104@glen-huntly
-DTSTAMP:20270102T060048Z
+DTSTAMP:20270102T064359Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:☁️ 15°/25° Partly cloudy
 DESCRIPTION:Chance of rain: 7%\nPartly cloudy. The chance of fog about the
   nearby hills in the early morning. Light winds becoming southerly 15 to 
  25 km/h in the early afternoon then becoming light in the late evening.\n
- \nData: Glen Huntly (BOM API)\nForecast updated: 4:26 pm AEDT
+ \nData: Glen Huntly (BOM API)\nForecast updated: 5:00 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20270105@glen-huntly
-DTSTAMP:20270102T060048Z
+DTSTAMP:20270102T064359Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:☀️ 14°/31° Sunny
 DESCRIPTION:Chance of rain: 2%\nThe chance of morning fog. Sunny day. Ligh
  t winds becoming south to southeasterly 15 to 20 km/h during the afternoo
  n then becoming light during the evening.\n\nData: Glen Huntly (BOM API)\
- nForecast updated: 4:26 pm AEDT
+ nForecast updated: 5:00 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20270106@glen-huntly
-DTSTAMP:20270102T060048Z
+DTSTAMP:20270102T064359Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:☀️ 21°/32° Sunny
 DESCRIPTION:Chance of rain: 6%\nSunny. Winds northerly 15 to 25 km/h shift
  ing south to southwesterly 20 to 30 km/h during the morning.\n\nData: Gle
- n Huntly (BOM API)\nForecast updated: 4:26 pm AEDT
+ n Huntly (BOM API)\nForecast updated: 5:00 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20270107@glen-huntly
-DTSTAMP:20270102T060048Z
+DTSTAMP:20270102T064359Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:⛅ 16°/25° Cloud clearing
 DESCRIPTION:Chance of rain: 5%\nCloud clearing. Winds southerly 15 to 25 k
- m/h.\n\nData: Glen Huntly (BOM API)\nForecast updated: 4:26 pm AEDT
+ m/h.\n\nData: Glen Huntly (BOM API)\nForecast updated: 5:00 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20270108@glen-huntly
-DTSTAMP:20270102T060048Z
+DTSTAMP:20270102T064359Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:☀️ 14°/32° Sunny
 DESCRIPTION:Chance of rain: 2%\nSunny. Light winds becoming southeast to s
  outhwesterly 15 to 25 km/h during the day.\n\nData: Glen Huntly (BOM API)
- \nForecast updated: 4:26 pm AEDT
+ \nForecast updated: 5:00 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bom-forecast-20270109@glen-huntly
-DTSTAMP:20270102T060048Z
+DTSTAMP:20270102T064359Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:⛅ 18°/28° Partly cloudy
 DESCRIPTION:Chance of rain: 20%\n10% chance of at least 0.9 mm\nPartly clo
  udy. Slight chance of a shower later in the day. Light winds becoming sou
  therly 20 to 30 km/h during the morning.\n\nData: Glen Huntly (BOM API)\n
- Forecast updated: 4:26 pm AEDT
+ Forecast updated: 5:00 pm AEDT
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
